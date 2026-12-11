@@ -7793,24 +7793,90 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration -->
+<!-- End of mermaid configuration --><meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  body { margin: 0; }
-  .site-bar { position: sticky; top: 0; z-index: 1000; background: #0f3b5f; color: #fff; padding: 10px 24px;
-              display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font: 15px/1.3 "Segoe UI", Arial, sans-serif; }
-  .site-bar .brand { font-weight: 700; font-size: 17px; color: #fff; text-decoration: none; margin-right: 10px; }
-  .site-bar a.item { color: #cfe3f3; text-decoration: none; padding: 3px 8px; border-radius: 4px; white-space: nowrap; }
-  .site-bar a.item:hover { background: #1f5a8a; color: #fff; }
-  .site-bar a.item.here { background: #fff; color: #0f3b5f; font-weight: 600; }
-  .site-note { background: #fff8e1; border-bottom: 1px solid #ecd98b; color: #5b4a00; padding: 9px 24px;
-               font: 14px/1.4 "Segoe UI", Arial, sans-serif; }
-  .site-foot { display: flex; justify-content: space-between; gap: 12px; padding: 18px 24px 40px;
-               font: 15px/1.3 "Segoe UI", Arial, sans-serif; border-top: 1px solid #ddd; margin-top: 30px; }
-  .site-foot a { color: #0f3b5f; text-decoration: none; font-weight: 600; }
-  .jp-Notebook { max-width: 1100px; margin: 0 auto; }
+  :root { --bg: #f3f0ea; --paper: #fbfaf6; --side: #e9e5da; --side-hover: #ddd8cb; --line: #ddd8ca; --ink: #26323a;
+          --muted: #6b7780; --accent: #1f6f8b; --accent-dark: #14506a; --code: #f1eee6; }
+  html { scroll-behavior: smooth; }
+  body.jp-Notebook {
+    background: var(--bg) !important; color: var(--ink); margin: 0 !important; padding: 0 0 0 292px !important;
+    --jp-layout-color0: var(--paper); --jp-layout-color1: var(--paper);
+    --jp-cell-editor-background: var(--code); --jp-cell-editor-border-color: var(--line);
+    --jp-content-font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    --jp-code-font-family: "Cascadia Code", "Cascadia Mono", Consolas, "Courier New", monospace;
+  }
+
+  /* the menu on the left */
+  .site-side { position: fixed; top: 0; bottom: 0; left: 0; width: 292px; box-sizing: border-box; overflow-y: auto;
+               background: var(--side); border-right: 1px solid var(--line); padding: 24px 14px 30px;
+               font: 14px/1.35 "Segoe UI", system-ui, Arial, sans-serif; z-index: 10; }
+  .site-side .brand { display: block; padding: 0 10px; color: var(--accent-dark); font-weight: 700; font-size: 20px; text-decoration: none; }
+  .site-side .tagline { padding: 3px 10px 14px; color: var(--muted); font-size: 12.5px; }
+  .site-side .grp { padding: 16px 10px 6px; color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+  .site-side .nav-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 10px;
+                         border-radius: 7px; color: var(--ink); text-decoration: none; }
+  .site-side .nav-item:hover { background: var(--side-hover); }
+  .site-side .nav-item.here { background: var(--paper); color: var(--accent-dark); font-weight: 600; box-shadow: inset 3px 0 0 var(--accent); }
+  .site-side .chip { flex: none; padding: 1px 8px; border-radius: 10px; background: #f1e4c4; color: #7a5a1a; font-size: 10.5px; font-weight: 600; }
+  .site-side .outline { margin: 2px 0 8px 18px; padding-left: 8px; border-left: 1px solid #cfc9ba; }
+  .site-side .outline a { display: block; padding: 3px 8px; border-radius: 5px; color: var(--muted); font-size: 13px; text-decoration: none; }
+  .site-side .outline a:hover { background: var(--side-hover); color: var(--ink); }
+  .site-side .side-links { margin-top: 20px; padding: 14px 10px 0; border-top: 1px solid #cfc9ba; }
+  .site-side .side-links a { display: block; padding: 3px 0; color: var(--accent); font-size: 13px; text-decoration: none; }
+  .site-side .side-links a:hover { text-decoration: underline; }
+
+  /* the page */
+  .site-content { max-width: 1020px; margin: 0 auto; padding: 30px 32px 70px; box-sizing: border-box; }
+  .site-note { margin: 0 0 18px; padding: 11px 16px; background: #edf3ef; border: 1px solid #d3e2da; border-left: 4px solid var(--accent);
+               border-radius: 8px; color: #2c4a45; font: 14.5px/1.5 "Segoe UI", system-ui, Arial, sans-serif; }
+  body.jp-Notebook main { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 26px 34px 30px;
+                          box-shadow: 0 1px 2px rgba(60, 50, 30, .05), 0 8px 24px rgba(60, 50, 30, .06); }
+  body.jp-Notebook .jp-Notebook-cell { margin: 12px 0; }
+
+  /* text */
+  body.jp-Notebook .jp-RenderedHTMLCommon { color: var(--ink); font-size: 16px; line-height: 1.65; }
+  body.jp-Notebook .jp-RenderedHTMLCommon h1 { margin: 0 0 .5em; color: var(--accent-dark); font-size: 2rem; font-weight: 700; }
+  body.jp-Notebook .jp-RenderedHTMLCommon h2 { margin: 1.6em 0 .6em; padding-bottom: .25em; border-bottom: 1px solid var(--line);
+                                               color: #1c3b4a; font-size: 1.45rem; font-weight: 650; }
+  body.jp-Notebook .jp-RenderedHTMLCommon h3 { color: #1c3b4a; font-size: 1.15rem; }
+  body.jp-Notebook .jp-RenderedHTMLCommon a { color: var(--accent); }
+  body.jp-Notebook .jp-RenderedHTMLCommon code { padding: .1em .38em; border-radius: 4px; background: var(--code); font-size: .9em; }
+  body.jp-Notebook .jp-RenderedHTMLCommon pre code { padding: 0; background: none; }
+  body.jp-Notebook .jp-RenderedHTMLCommon hr { border: 0; border-top: 1px solid var(--line); }
+  body.jp-Notebook .jp-RenderedHTMLCommon table { border-collapse: separate; border-spacing: 0; margin: 1em 0; font-size: 15px;
+                                                  border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  body.jp-Notebook .jp-RenderedHTMLCommon th { padding: 8px 12px; background: #efeadf; color: #1c3b4a; text-align: left; border: 0; }
+  body.jp-Notebook .jp-RenderedHTMLCommon td { padding: 7px 12px; border: 0; border-top: 1px solid #e8e3d6; }
+  body.jp-Notebook .jp-RenderedHTMLCommon tbody tr:nth-child(even) { background: rgba(120, 100, 60, .035); }
+  body.jp-Notebook .jp-RenderedHTMLCommon details { margin: 10px 0; padding: 8px 14px; background: #f4f1e8; border: 1px solid var(--line); border-radius: 8px; }
+  body.jp-Notebook .jp-RenderedHTMLCommon summary { color: var(--accent-dark); font-weight: 600; cursor: pointer; }
+
+  /* code and results */
+  body.jp-Notebook .jp-InputArea-editor { border: 1px solid var(--line); border-radius: 8px; background: var(--code); }
+  body.jp-Notebook .jp-InputArea-editor pre, body.jp-Notebook .jp-RenderedText pre { font-size: 13.5px; line-height: 1.55; }
+  body.jp-Notebook .jp-InputPrompt, body.jp-Notebook .jp-OutputPrompt { color: #a39d8e; font-size: 12px; }
+  body.jp-Notebook .jp-OutputArea-output { overflow-x: auto; }
+  body.jp-Notebook .jp-RenderedImage img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  body.jp-Notebook .jp-RenderedHTMLCommon .dataframe { font-size: 13px; }
+
+  /* previous / next */
+  .pager { display: flex; justify-content: space-between; gap: 14px; margin-top: 26px; font: 15px/1.3 "Segoe UI", system-ui, Arial, sans-serif; }
+  .pager a { flex: 1; max-width: 48%; box-sizing: border-box; padding: 12px 16px; background: var(--paper); border: 1px solid var(--line);
+             border-radius: 10px; color: var(--accent-dark); font-weight: 600; text-decoration: none; }
+  .pager a:hover { border-color: var(--accent); }
+  .pager a small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+  .pager a.next { text-align: right; margin-left: auto; }
+
+  @media (max-width: 960px) {
+    body.jp-Notebook { padding-left: 0 !important; }
+    .site-side { position: static; width: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+    .site-content { padding: 18px 14px 50px; }
+    body.jp-Notebook main { padding: 18px 16px; }
+  }
+  @media print { .site-side, .pager, .site-note { display: none; } body.jp-Notebook { padding: 0 !important; } }
 </style>
 </head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="site-bar"><a class="brand" href="index.html">IFS Lab Course</a><a class="item" href="index.html">Home</a><a class="item" href="setup.html">Setup</a><a class="item" href="01_Station_data.html">Lab 01</a><a class="item here" href="02_Weather_forecast_GFS.html">Lab 02</a><a class="item" href="03_Maps_of_the_basin.html">Lab 03</a><a class="item" href="HMS_1_Run_by_code.html">HEC-HMS 1</a><a class="item" href="HMS_2_Run_by_hand_and_results.html">HEC-HMS 2</a><a class="item" href="04_How_good_was_the_forecast.html">Lab 04</a><a class="item" href="05_An_API_on_the_database.html">Lab 05</a><a class="item" href="06_1_Install_and_check.html">Lab 06 · 1</a><a class="item" href="06_2_Build_and_run.html">Lab 06 · 2</a></header><div class="site-note">This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> below, or use your own PC (see Setup).</div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><aside class="site-side"><a class="brand" href="index.html">IFS Lab Course</a><div class="tagline">Chukha inflow forecasting, hands-on</div><div class="grp">Start</div><a class="nav-item" href="index.html"><span>Home</span></a><a class="nav-item" href="setup.html"><span>Setup</span></a><div class="grp">Labs</div><a class="nav-item" href="01_Station_data.html"><span>01 · Station data</span></a><a class="nav-item here" href="02_Weather_forecast_GFS.html"><span>02 · Weather forecast (GFS)</span></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-Where-the-forecast-comes-from">1. Where the forecast comes from</a><a href="#2.-Read-the-forecast">2. Read the forecast</a><a href="#3.-One-run-as-a-heatmap">3. One run as a heatmap</a><a href="#4.-The-four-runs-together">4. The four runs together</a><a href="#5.-Forecast-against-the-gauges">5. Forecast against the gauges</a><a href="#6.-Rain-per-day">6. Rain per day</a><a href="#7.-Did-the-forecast-catch-the-rain?">7. Did the forecast catch the rain?</a><a href="#8.-Every-sub-basin,-every-run">8. Every sub-basin, every run</a><a href="#9.-Save-to-the-database">9. Save to the database</a><a href="#What-you-did">What you did</a></div><a class="nav-item" href="03_Maps_of_the_basin.html"><span>03 · Maps of the basin</span></a><a class="nav-item" href="HMS_1_Run_by_code.html"><span>HEC-HMS 1 · Run by code</span><span class="chip">own PC</span></a><a class="nav-item" href="HMS_2_Run_by_hand_and_results.html"><span>HEC-HMS 2 · By hand, results</span><span class="chip">own PC</span></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><span>04 · How good was the forecast</span></a><a class="nav-item" href="05_An_API_on_the_database.html"><span>05 · An API on the database</span></a><a class="nav-item" href="06_1_Install_and_check.html"><span>06 · 1 Install Node.js</span><span class="chip">own PC</span></a><a class="nav-item" href="06_2_Build_and_run.html"><span>06 · 2 Build and run the dashboard</span><span class="chip">own PC</span></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course">GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip">Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note">This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> below, or use your own PC (see Setup).</div>
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d6d5afc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -9882,5 +9948,5 @@ memory usage: 258.9 KB
 </div>
 </div>
 </main>
-<footer class="site-foot"><a href="01_Station_data.html">← Lab 01</a><a href="03_Maps_of_the_basin.html">Lab 03 →</a></footer></body>
+<nav class="pager"><a class="prev" href="01_Station_data.html"><small>Previous</small>← 01 · Station data</a><a class="next" href="03_Maps_of_the_basin.html"><small>Next</small>03 · Maps of the basin →</a></nav></div></body>
 </html>
