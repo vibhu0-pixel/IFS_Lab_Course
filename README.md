@@ -2,7 +2,8 @@
 
 Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in Bhutan.
 
-To read the labs on the web: <https://vibhu0-pixel.github.io/IFS_Lab_Course/>
+- To read the labs on the web: <https://vibhu0-pixel.github.io/IFS_Lab_Course/>
+- The labs on GitHub: <https://github.com/vibhu0-pixel/IFS_Lab_Course>
 
 | Notebook | What you do |
 | :-- | :-- |

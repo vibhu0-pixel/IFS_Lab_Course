@@ -7793,7 +7793,7 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- End of mermaid configuration --><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><script>try { if (localStorage.getItem('ifs-menu') === 'closed') document.documentElement.classList.add('menu-closed'); } catch (e) {}function ifsToggleMenu() {  var closed = document.documentElement.classList.toggle('menu-closed');  try { localStorage.setItem('ifs-menu', closed ? 'closed' : 'open'); } catch (e) {}}</script>
 <style>
   /* the same design values as the CIFS dashboard (frontend styles.css / tabs.css) */
   :root { --navy-1: #16294a; --navy-2: #1e3a5f; --bg: #f6f8fb; --surface: #ffffff; --border: #e2e8f0; --text: #0f172a;
@@ -7949,16 +7949,86 @@ a.anchor-link {
   .t-blue { background: linear-gradient(145deg, #3b82f6, #1d4ed8); } .t-teal { background: linear-gradient(145deg, #0891b2, #0e7490); }
   .t-green { background: linear-gradient(145deg, #059669, #047857); } .t-purple { background: linear-gradient(145deg, #8b5cf6, #6d28d9); }
 
+  /* the logo picture (CIFS) and the white glass bar under the header (as the dashboard's tab bar) */
+  .app-header .logo-box.img { width: auto; padding: .3rem .55rem; border-radius: .65rem; }
+  .app-header .logo-box.img img { height: 34px; width: auto; display: block; }
+  .crumb-bar { position: sticky; top: 65px; z-index: 1030; background: rgba(255, 255, 255, .94);
+               backdrop-filter: blur(12px) saturate(160%); -webkit-backdrop-filter: blur(12px) saturate(160%);
+               border-bottom: 1px solid #e2e8f0; box-shadow: 0 3px 14px rgba(15, 23, 42, .07); }
+  .crumb-bar .cb-in { max-width: 1560px; margin: 0 auto; padding: .45rem 1.25rem; box-sizing: border-box; display: flex; align-items: center; gap: 1rem; }
+  .crumb-bar .cb-where { display: flex; align-items: center; gap: .55rem; min-width: 0; font-size: .86rem; font-weight: 700; color: #475569; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crumb-bar .cb-where > i:first-child { color: var(--teal-2); }
+  .crumb-bar .cb-where .fa-chevron-right { font-size: .6rem; color: #94a3b8; }
+  .crumb-bar .cb-where a { color: #475569; text-decoration: none; } .crumb-bar .cb-where a:hover { color: var(--teal-2); }
+  .crumb-bar .cb-where b { color: var(--text); font-weight: 800; }
+  .crumb-bar .cb-nav { margin-left: auto; display: flex; gap: .3rem; }
+  .cb-btn { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .85rem; border-radius: .8rem; border: 1px solid transparent;
+            color: #475569; font-size: .84rem; font-weight: 700; text-decoration: none; transition: background .15s ease, color .15s ease; }
+  .cb-btn:hover { background: #f1f5f9; color: var(--text); }
+  .cb-btn.on { background: linear-gradient(135deg, var(--teal-1), var(--teal-2)); color: #fff; box-shadow: 0 6px 16px rgba(15, 118, 110, .28); }
+  .cb-btn.on:hover { filter: brightness(1.06); color: #fff; }
+  html { scroll-padding-top: 132px; }
+  .site-side { top: 132px; max-height: calc(100vh - 152px); }
+  .card-lift { transition: transform .18s ease, box-shadow .18s ease; }
+
+  /* the menu opens and closes (button left in the bar under the header) */
+  .cb-toggle { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: .7rem;
+               background: #fff; color: #475569; cursor: pointer; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+  .cb-toggle:hover { background: #f0fdfa; border-color: #5eead4; color: var(--teal-1); }
+  html.menu-closed .site-side { display: none; }
+  html.menu-closed .site-content { max-width: 1180px; margin: 0 auto; }
+  html.menu-closed .cb-toggle { background: linear-gradient(135deg, var(--teal-1), var(--teal-2)); border-color: transparent; color: #fff; }
+
+  /* Print / PDF menu */
+  .cb-print { position: relative; }
+  .cb-print > summary { list-style: none; cursor: pointer; } .cb-print > summary::-webkit-details-marker { display: none; }
+  .cb-print .cb-caret { font-size: .7rem; opacity: .7; }
+  .cb-print[open] > summary { background: #f1f5f9; color: var(--text); }
+  .cb-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 1200; width: 260px; padding: .45rem; background: #fff;
+             border: 1px solid var(--border); border-radius: .8rem; box-shadow: 0 14px 38px rgba(3, 10, 25, .22); }
+  .cb-menu button, .cb-menu a { width: 100%; display: flex; align-items: center; gap: .6rem; padding: .5rem .55rem; border: 0; border-radius: .55rem;
+             background: transparent; color: #334155; font: 600 .82rem 'Inter', system-ui, sans-serif; text-align: left; text-decoration: none; cursor: pointer; }
+  .cb-menu button i, .cb-menu a i { width: 16px; text-align: center; color: var(--muted); }
+  .cb-menu button:hover, .cb-menu a:hover { background: #f0fdfa; color: var(--teal-1); }
+  .cb-menu button:hover i, .cb-menu a:hover i { color: var(--teal-1); }
+  .cb-menu .cb-hint { margin: .3rem .2rem 0; padding-top: .45rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .72rem; line-height: 1.4; }
+  .print-book { max-width: 1080px; margin: 0 auto; padding: 1.25rem; }
+  .print-top { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: 1rem; padding: .7rem .9rem; border-radius: .8rem;
+               background: #f0fdfa; border: 1px solid #99f6e4; color: #115e59; font-size: .86rem; }
+  .print-top > div { flex: 1 1 320px; }
+
   @media (max-width: 980px) {
     .site-layout { display: block; padding: .8rem; }
     .site-side { position: static; max-height: none; margin-bottom: .8rem; }
     body.jp-Notebook main { padding: 1rem 1rem 1.2rem; }
-    .app-header .brand-sub, .hdr-pill .lbl { display: none; }
+    .app-header .brand-sub, .hdr-pill .lbl, .cb-btn .lbl { display: none; }
+    .crumb-bar { position: static; }
   }
-  @media print { .app-header, .site-side, .pager, .site-note { display: none; } .site-layout { display: block; } }
+  @page { size: A4 portrait; margin: 14mm 12mm 16mm; }
+  @media print {
+    html { font-size: 10pt; }
+    body.jp-Notebook .jp-RenderedHTMLCommon { font-size: 10.5pt; line-height: 1.5; }
+    body.jp-Notebook .jp-RenderedHTMLCommon h1 { font-size: 18pt; }
+    body.jp-Notebook .jp-RenderedHTMLCommon h2 { font-size: 13.5pt; margin-top: 1.2em; }
+    body.jp-Notebook .jp-RenderedHTMLCommon table { font-size: 9pt; }
+    body.jp-Notebook .jp-InputArea-editor pre, body.jp-Notebook .jp-RenderedText pre {
+      font-size: 8.3pt; line-height: 1.45; white-space: pre-wrap; word-break: break-word; }
+    body.jp-Notebook main * { overflow: visible !important; }      /* no scrollbars on paper */
+    body.jp-Notebook .jp-InputArea, body.jp-Notebook .jp-OutputArea-child { break-inside: avoid; }
+    .tiles { grid-template-columns: repeat(4, 1fr); }
+    body.jp-Notebook .jp-RenderedImage img { max-width: 100% !important; height: auto !important; }
+    .app-header, .crumb-bar, .site-side, .pager, .site-note, .print-top { display: none !important; }
+    html.menu-closed .site-content, .site-layout, .site-content, .print-book { display: block; max-width: none; margin: 0; padding: 0; }
+    body.jp-Notebook { background: #fff !important; }
+    body.jp-Notebook main { background: #fff; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .chapter-break { break-before: page; page-break-before: always; }
+    body.jp-Notebook .jp-RenderedHTMLCommon h1, body.jp-Notebook .jp-RenderedHTMLCommon h2 { break-after: avoid; }
+    body.jp-Notebook .jp-RenderedImage, body.jp-Notebook .jp-RenderedHTMLCommon table { break-inside: avoid; }
+    .hero, .tile, body.jp-Notebook .jp-RenderedHTMLCommon h2::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><span class="hdr-pill own"><i class="fa-solid fa-desktop"></i><span class="lbl">Own PC only</span></span><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><div class="grp">Labs</div><a class="nav-item" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span><em class="badge">Colab</em></a><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span><em class="badge">Colab</em></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span><em class="badge">Colab</em></a><a class="nav-item here" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS 1 · Run by code</span><em class="badge warn">own PC</em></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-The-input,-from-the-database">1. The input, from the database</a><a href="#2.-Put-the-input-into-the-model">2. Put the input into the model</a><a href="#3.-Run-the-model">3. Run the model</a><a href="#4.-The-output">4. The output</a><a href="#5.-Same-as-the-live-system?">5. Same as the live system?</a><a href="#6.-Save-to-the-database">6. Save to the database</a><a href="#7.-What-if-...?-(not-saved)">7. What if ...? (not saved)</a></div><a class="nav-item" href="HMS_2_Run_by_hand_and_results.html"><i class="ico fa-solid fa-sliders"></i><span class="txt">HEC-HMS 2 · By hand, results</span><em class="badge warn">own PC</em></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span><em class="badge">Colab</em></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span><em class="badge">Colab</em></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span><em class="badge warn">own PC</em></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span><em class="badge warn">own PC</em></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note warn"><i class="fa-solid fa-desktop"></i><div>This lab runs on <b>your own PC only</b> (it cannot run on Colab). This page is for reading.</div></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><span class="hdr-pill own"><i class="fa-solid fa-desktop"></i><span class="lbl">Own PC only</span></span><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="crumb-bar"><div class="cb-in"><button class="cb-toggle" type="button" onclick="ifsToggleMenu()" title="Show or hide the menu" aria-label="Show or hide the menu"><i class="fa-solid fa-bars"></i></button><div class="cb-where"><i class="fa-solid fa-graduation-cap"></i><a href="index.html">Course</a><i class="fa-solid fa-chevron-right"></i><b>HEC-HMS 1 · Run by code</b></div><div class="cb-nav"><details class="cb-print"><summary class="cb-btn"><i class="fa-solid fa-print"></i><span class="lbl">Print / PDF</span><i class="fa-solid fa-caret-down cb-caret"></i></summary><div class="cb-menu"><button type="button" onclick="this.closest('details').open = false; window.print();"><i class="fa-regular fa-file-lines"></i>This chapter</button><a href="print_all.html?print=1" target="_blank"><i class="fa-solid fa-book"></i>Whole module (all chapters)</a><div class="cb-hint">In the print window, choose <b>Save as PDF</b> to get a PDF.</div></div></details><a class="cb-btn" href="03_Maps_of_the_basin.html"><i class="fa-solid fa-arrow-left"></i><span class="lbl">Previous</span></a><a class="cb-btn on" href="HMS_2_Run_by_hand_and_results.html"><span class="lbl">Next</span><i class="fa-solid fa-arrow-right"></i></a></div></div></div><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><div class="grp">Labs</div><a class="nav-item" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span><em class="badge">Colab</em></a><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span><em class="badge">Colab</em></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span><em class="badge">Colab</em></a><a class="nav-item here" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS 1 · Run by code</span><em class="badge warn">own PC</em></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-The-input,-from-the-database">1. The input, from the database</a><a href="#2.-Put-the-input-into-the-model">2. Put the input into the model</a><a href="#3.-Run-the-model">3. Run the model</a><a href="#4.-The-output">4. The output</a><a href="#5.-Same-as-the-live-system?">5. Same as the live system?</a><a href="#6.-Save-to-the-database">6. Save to the database</a><a href="#7.-What-if-...?-(not-saved)">7. What if ...? (not saved)</a></div><a class="nav-item" href="HMS_2_Run_by_hand_and_results.html"><i class="ico fa-solid fa-sliders"></i><span class="txt">HEC-HMS 2 · By hand, results</span><em class="badge warn">own PC</em></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span><em class="badge">Colab</em></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span><em class="badge">Colab</em></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span><em class="badge warn">own PC</em></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span><em class="badge warn">own PC</em></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note warn"><i class="fa-solid fa-desktop"></i><div>This lab runs on <b>your own PC only</b> (it cannot run on Colab). This page is for reading.</div></div>
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=29ece1d8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
