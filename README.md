@@ -2,6 +2,8 @@
 
 Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in Bhutan.
 
+To read the labs on the web: <https://vibhu0-pixel.github.io/IFS_Lab_Course/>
+
 | Notebook | What you do |
 | :-- | :-- |
 | `01_Station_data.ipynb` | Read, fix and plot rain, river and weather-station data; heatmaps and matrix plots; save the readings in a database |
@@ -24,9 +26,8 @@ There are two ways to run the labs. **Way 1, Google Colab, is the easiest.**
 You install nothing. You need a Google account (Gmail works) and a web browser.
 
 1. Open <https://colab.research.google.com> and sign in.
-2. Click the **Open in Colab** button at the top of a notebook on this page, or **File, Open notebook, GitHub** and paste the address of this page.
+2. Click the **Open in Colab** button at the top of a lab, or **File, Open notebook, GitHub** and paste `https://github.com/vibhu0-pixel/IFS_Lab_Course`, then pick a notebook.
 3. Click **Runtime, Run all**. The first cell fetches the data.
-   - Private labs: in Colab click the key icon on the left, add a secret named `GITHUB_TOKEN` (the key your instructor gives you) and switch **Notebook access** on.
 4. To keep your work, click **File, Save a copy in Drive**.
 
 - Colab forgets everything when you close it. Next time, just run all the cells again.
@@ -107,11 +108,11 @@ code --install-extension cweijan.vscode-office
 
 ```
 cd C:\
-git clone <address of this page> chp-labs
+git clone https://github.com/vibhu0-pixel/IFS_Lab_Course.git chp-labs
 cd chp-labs
 ```
 
-**Or with a ZIP:** on this GitHub page, click the green **Code** button, then **Download ZIP**. Right-click the zip, choose **Extract All**, rename the folder to `chp-labs`, and put it in `C:\`. The `data` folder must be at `C:\chp-labs\data`.
+**Or with a ZIP:** open <https://github.com/vibhu0-pixel/IFS_Lab_Course>, click the green **Code** button, then **Download ZIP**. Right-click the zip, choose **Extract All**, rename the folder to `chp-labs`, and put it in `C:\`. The `data` folder must be at `C:\chp-labs\data`.
 
 - Do not use a OneDrive folder.
 
