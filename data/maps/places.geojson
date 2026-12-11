@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "places",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "place": "Chhukha dam", "kind": "dam" }, "geometry": { "type": "Point", "coordinates": [ 89.5314, 27.1103 ] } },
+{ "type": "Feature", "properties": { "place": "Damchu", "kind": "river logger" }, "geometry": { "type": "Point", "coordinates": [ 89.5251, 27.2503 ] } },
+{ "type": "Feature", "properties": { "place": "Tanalung", "kind": "river logger" }, "geometry": { "type": "Point", "coordinates": [ 89.5642, 27.1879 ] } }
+]
+}

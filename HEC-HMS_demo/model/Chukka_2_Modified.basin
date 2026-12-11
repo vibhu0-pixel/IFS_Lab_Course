@@ -1,0 +1,3857 @@
+Basin: Chukka-2 Modified
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:58:21
+     Version: 4.13
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: SB1
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.77576722182108
+     Longitude Degrees: 89.31054317396813
+     Canvas X: 136352.01786953665
+     Canvas Y: 3077824.436768342
+     Area: 198.77
+     Downstream: J1
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.9
+     Percent of Subbasin: 39.83
+     Index Precipitation: 44.11
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3881.65
+     Percent of Subbasin: 49.58
+     Index Precipitation: 44.23
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5237.35
+     Percent of Subbasin: 10.28
+     Index Precipitation: 43.23
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6593.1
+     Percent of Subbasin: 0.31
+     Index Precipitation: 32.7
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Subbasin: SB2
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.696195805430964
+     Longitude Degrees: 89.36166177531464
+     Canvas X: 141133.21793275568
+     Canvas Y: 3068849.6240447257
+     Area: 98.378
+     Downstream: J1
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 3831.9
+     Percent of Subbasin: 14.66
+     Index Precipitation: 44.84
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 4355.65
+     Percent of Subbasin: 44.4
+     Index Precipitation: 37.4
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4879.35
+     Percent of Subbasin: 36.0
+     Index Precipitation: 44.87
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5403.1
+     Percent of Subbasin: 4.94
+     Index Precipitation: 52.32
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J1
+     Last Modified Date: 30 May 2026
+     Last Modified Time: 12:14:09
+     Canvas X: 134128.05916266335
+     Canvas Y: 3069338.164695542
+     Downstream: R1
+End:
+
+Reach: R1
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 130978.05916266335
+     Canvas Y: 3064478.164695542
+     From Canvas X: 134128.05916266335
+     From Canvas Y: 3069338.164695542
+     Downstream: J2
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.7347
+     Muskingum x: 0.2
+     Muskingum Steps: 3
+     Channel Loss: None
+End:
+
+Subbasin: SB3
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.663556098765863
+     Longitude Degrees: 89.2183861218399
+     Canvas X: 126878.58612207744
+     Canvas Y: 3065655.8713983577
+     Area: 128.79
+     Downstream: J2
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2339.4
+     Percent of Subbasin: 21.86
+     Index Precipitation: 45.42
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3322.15
+     Percent of Subbasin: 46.5
+     Index Precipitation: 36.82
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4304.85
+     Percent of Subbasin: 29.40
+     Index Precipitation: 42.45
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5287.6
+     Percent of Subbasin: 2.24
+     Index Precipitation: 41.81
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J2
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:24:48
+     Canvas X: 130978.05916266335
+     Canvas Y: 3064478.164695542
+     Downstream: R2
+End:
+
+Reach: R2
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 133198.05916266335
+     Canvas Y: 3058838.164695542
+     From Canvas X: 130978.05916266335
+     From Canvas Y: 3064478.164695542
+     Downstream: J3
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.9501
+     Muskingum x: 0.2
+     Muskingum Steps: 4
+     Channel Loss: None
+End:
+
+Subbasin: SB4
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.616792715038567
+     Longitude Degrees: 89.27033353098938
+     Canvas X: 131851.42749595898
+     Canvas Y: 3060313.288509789
+     Area: 119.83
+     Downstream: J3
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 3154.9
+     Percent of Subbasin: 16.1
+     Index Precipitation: 33.75
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3860.65
+     Percent of Subbasin: 32.76
+     Index Precipitation: 33.96
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4566.35
+     Percent of Subbasin: 48.3
+     Index Precipitation: 35.77
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5272.1
+     Percent of Subbasin: 2.84
+     Index Precipitation: 26.32
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J3
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:25:44
+     Canvas X: 133198.05916266335
+     Canvas Y: 3058838.164695542
+     Downstream: R3
+End:
+
+Reach: R3
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 145673.28187246842
+     Canvas Y: 3039378.6004140084
+     From Canvas X: 133198.05916266335
+     From Canvas Y: 3058838.164695542
+     Downstream: J4
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 3.482
+     Muskingum x: 0.2
+     Muskingum Steps: 16
+     Channel Loss: None
+End:
+
+Subbasin: SB5
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.571215723011793
+     Longitude Degrees: 89.43725462559765
+     Canvas X: 148194.6205547409
+     Canvas Y: 3054772.086621145
+     Area: 140.89
+     Downstream: J5
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2319.4
+     Percent of Subbasin: 24.47
+     Index Precipitation: 24.96
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3262.15
+     Percent of Subbasin: 40.27
+     Index Precipitation: 24.96
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4204.85
+     Percent of Subbasin: 31.59
+     Index Precipitation: 28.94
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5147.6
+     Percent of Subbasin: 3.67
+     Index Precipitation: 45.6
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J5
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:26:44
+     Canvas X: 147718.05916266335
+     Canvas Y: 3045668.164695542
+     Downstream: R5
+End:
+
+Reach: R5
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 145673.28187246842
+     Canvas Y: 3039378.6004140084
+     From Canvas X: 147718.05916266335
+     From Canvas Y: 3045668.164695542
+     Downstream: J4
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.659
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB6
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.508301356489145
+     Longitude Degrees: 89.32458863075087
+     Canvas X: 149699.86519447184
+     Canvas Y: 3059486.4762210883
+     Area: 259.24
+     Downstream: J4
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2339.4
+     Percent of Subbasin: 25.9
+     Index Precipitation: 6.97
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3322.15
+     Percent of Subbasin: 46.94
+     Index Precipitation: 13.18
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4304.85
+     Percent of Subbasin: 24.88
+     Index Precipitation: 17.33
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5287.6
+     Percent of Subbasin: 2.28
+     Index Precipitation: 27.38
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J4
+     Last Modified Date: 6 June 2026
+     Last Modified Time: 11:53:12
+     Canvas X: 145673.28187246842
+     Canvas Y: 3039378.6004140084
+     Downstream: R4
+End:
+
+Reach: R4
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 147176.56454277533
+     Canvas Y: 3034485.3679186497
+     From Canvas X: 145673.28187246842
+     From Canvas Y: 3039378.6004140084
+     Observed Hydrograph Gage: Bongde Paro
+     Downstream: J6
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.661
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB7
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.439724400613713
+     Longitude Degrees: 89.41221732428026
+     Canvas X: 145298.20005615082
+     Canvas Y: 3040262.219966841
+     Area: 180.65
+     Observed Hydrograph Gage: Bongde Paro
+     Downstream: J6
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2339.4
+     Percent of Subbasin: 23.68
+     Index Precipitation: 2.32
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3322.15
+     Percent of Subbasin: 38.1
+     Index Precipitation: 5.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4304.85
+     Percent of Subbasin: 33.89
+     Index Precipitation: 5.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5287.6
+     Percent of Subbasin: 4.33
+     Index Precipitation: 13.18
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 21.04
+     Initial Loss: 4.0
+     Constant Loss Rate: 1.903
+
+     Transform: SCS
+     Lag: 3271
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.8851
+     Monthly rate: 0.7972
+     Monthly rate: 0.718
+     Monthly rate: 0.9824
+     Monthly rate: 1.344
+     Monthly rate: 1.86
+     Monthly rate: 5.957
+     Monthly rate: 6.844
+     Monthly rate: 3.227
+     Monthly rate: 2.802
+     Monthly rate: 2.049
+     Monthly rate: 1.277
+End:
+
+Junction: J6
+     Last Modified Date: 26 June 2026
+     Last Modified Time: 12:15:16
+     Canvas X: 147176.56454277533
+     Canvas Y: 3034485.3679186497
+     Computation Point: Yes
+     Observed Hydrograph Gage: Bongde Paro
+     Downstream: R6
+End:
+
+Reach: R6
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 152158.05916266335
+     Canvas Y: 3027998.164695542
+     From Canvas X: 147176.56454277533
+     From Canvas Y: 3034485.3679186497
+     Observed Hydrograph Gage: Bongde Paro
+     Downstream: J7
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 2.637
+     Muskingum x: 0.2
+     Muskingum Steps: 12
+     Channel Loss: None
+End:
+
+Subbasin: SB8
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:05:54
+     Latitude Degrees:  27.34867124179275
+     Longitude Degrees: 89.46008046177485
+     Canvas X: 147514.48724352597
+     Canvas Y: 3035141.0682825213
+     Area: 105.03
+     Downstream: J7
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 23.15
+     Index Precipitation: 1.07
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 51.33
+     Index Precipitation: 1.07
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 25.06
+     Index Precipitation: 1.07
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.46
+     Index Precipitation: 1.07
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 3.757
+     Initial Loss: 20.0
+     Constant Loss Rate: 1.241
+
+     Transform: SCS
+     Lag: 1426
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.03058
+     Monthly rate: 0.02754
+     Monthly rate: 0.02481
+     Monthly rate: 0.03394
+     Monthly rate: 0.04644
+     Monthly rate: 0.05843
+     Monthly rate: 0.07351
+     Monthly rate: 0.06568
+     Monthly rate: 0.05869
+     Monthly rate: 0.05096
+     Monthly rate: 0.04424
+     Monthly rate: 0.03678
+End:
+
+Junction: J7
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:27:44
+     Canvas X: 152158.05916266335
+     Canvas Y: 3027998.164695542
+     Downstream: R7
+End:
+
+Reach: R7
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 158278.05916266335
+     Canvas Y: 3025898.164695542
+     From Canvas X: 152158.05916266335
+     From Canvas Y: 3027998.164695542
+     Downstream: J9
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.642
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB11
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.714464553346982
+     Longitude Degrees: 89.5026133097844
+     Canvas X: 155103.5823306172
+     Canvas Y: 3070472.2169836997
+     Area: 204.28
+     Downstream: J17
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2339.4
+     Percent of Subbasin: 23.49
+     Index Precipitation: 147.62
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3322.15
+     Percent of Subbasin: 46.3
+     Index Precipitation: 115.95
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4304.85
+     Percent of Subbasin: 25.4
+     Index Precipitation: 115.95
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5287.6
+     Percent of Subbasin: 4.81
+     Index Precipitation: 138.94
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 33.06
+     Initial Loss: 5.0
+     Constant Loss Rate: 10.32
+
+     Transform: SCS
+     Lag: 1770
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.105
+     Monthly rate: 0.5527
+     Monthly rate: 0.4978
+     Monthly rate: 0.6811
+     Monthly rate: 1.398
+     Monthly rate: 1.641
+     Monthly rate: 3.245
+     Monthly rate: 6.194
+     Monthly rate: 6.948
+     Monthly rate: 3.476
+     Monthly rate: 2.486
+     Monthly rate: 1.328
+End:
+
+Junction: J17
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:44:15
+     Canvas X: 161158.05916266335
+     Canvas Y: 3068048.164695542
+     Downstream: R17
+End:
+
+Reach: R17
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 167218.05916266335
+     Canvas Y: 3056678.164695542
+     From Canvas X: 161158.05916266335
+     From Canvas Y: 3068048.164695542
+     Downstream: J18
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.206
+     Muskingum x: 0.2
+     Muskingum Steps: 1
+     Channel Loss: None
+End:
+
+Subbasin: SB12
+     Last Modified Date: 19 August 2026
+     Last Modified Time: 05:41:33
+     Latitude Degrees:  27.61381083273072
+     Longitude Degrees: 89.52102683825724
+     Canvas X: 151098.43863386114
+     Canvas Y: 3041236.595398463
+     Area: 128.88
+     Downstream: J18
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2317.6
+     Percent of Subbasin: 22.76
+     Index Precipitation: 96.19
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3256.85
+     Percent of Subbasin: 49.65
+     Index Precipitation: 82.81
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4196.15
+     Percent of Subbasin: 25.68
+     Index Precipitation: 73.76
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5135.4
+     Percent of Subbasin: 1.91
+     Index Precipitation: 86.56
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 33.06
+     Initial Loss: 5.0
+     Constant Loss Rate: 10.32
+
+     Transform: SCS
+     Lag: 1770
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.105
+     Monthly rate: 0.5527
+     Monthly rate: 0.4978
+     Monthly rate: 0.6811
+     Monthly rate: 1.398
+     Monthly rate: 1.641
+     Monthly rate: 3.245
+     Monthly rate: 6.194
+     Monthly rate: 6.948
+     Monthly rate: 3.476
+     Monthly rate: 2.486
+     Monthly rate: 1.328
+End:
+
+Subbasin: SB13
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.66672393923662
+     Longitude Degrees: 89.61261206720697
+     Canvas X: 165812.89702281734
+     Canvas Y: 3064875.018895706
+     Area: 103.55
+     Downstream: J18
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 36.75
+     Index Precipitation: 127.82
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 52.15
+     Index Precipitation: 83.78
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 10.86
+     Index Precipitation: 83.78
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.24
+     Index Precipitation: 127.82
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 33.06
+     Initial Loss: 5.0
+     Constant Loss Rate: 10.32
+
+     Transform: SCS
+     Lag: 1770
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.105
+     Monthly rate: 0.5527
+     Monthly rate: 0.4978
+     Monthly rate: 0.6811
+     Monthly rate: 1.398
+     Monthly rate: 1.641
+     Monthly rate: 3.245
+     Monthly rate: 6.194
+     Monthly rate: 6.948
+     Monthly rate: 3.476
+     Monthly rate: 2.486
+     Monthly rate: 1.328
+End:
+
+Junction: J18
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:44:32
+     Canvas X: 167218.05916266335
+     Canvas Y: 3056678.164695542
+     Downstream: R18
+End:
+
+Reach: R18
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 169708.05916266335
+     Canvas Y: 3040328.164695542
+     From Canvas X: 167218.05916266335
+     From Canvas Y: 3056678.164695542
+     Downstream: J19
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.3571
+     Muskingum x: 0.2
+     Muskingum Steps: 2
+     Channel Loss: None
+End:
+
+Subbasin: SB14
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.521647061679335
+     Longitude Degrees: 89.62290887656604
+     Canvas X: 160020.13356956822
+     Canvas Y: 3026877.5855138176
+     Area: 225.07
+     Observed Hydrograph Gage: Lungtenphu
+     Downstream: J19
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 33.62
+     Index Precipitation: 24.23
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 52.6
+     Index Precipitation: 28.81
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 13.46
+     Index Precipitation: 31.07
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.32
+     Index Precipitation: 46.64
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 33.06
+     Initial Loss: 5.0
+     Constant Loss Rate: 10.32
+
+     Transform: SCS
+     Lag: 1770
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.105
+     Monthly rate: 0.5527
+     Monthly rate: 0.4978
+     Monthly rate: 0.6811
+     Monthly rate: 1.398
+     Monthly rate: 1.641
+     Monthly rate: 3.245
+     Monthly rate: 6.194
+     Monthly rate: 6.948
+     Monthly rate: 3.476
+     Monthly rate: 2.486
+     Monthly rate: 1.328
+End:
+
+Junction: J19
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 12:15:19
+     Canvas X: 169708.05916266335
+     Canvas Y: 3040328.164695542
+     Computation Point: Yes
+     Observed Hydrograph Gage: Lungtenphu
+     Downstream: R19
+End:
+
+Reach: R19
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 161428.05916266335
+     Canvas Y: 3033698.164695542
+     From Canvas X: 169708.05916266335
+     From Canvas Y: 3040328.164695542
+     Observed Hydrograph Gage: Lungtenphu
+     Downstream: J20
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 2.648
+     Muskingum x: 0.2
+     Muskingum Steps: 12
+     Channel Loss: None
+End:
+
+Subbasin: SB16
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.42369004288301
+     Longitude Degrees: 89.67854531537428
+     Canvas X: 171598.634305254
+     Canvas Y: 3037751.458086485
+     Area: 193.93
+     Downstream: J20
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 31.02
+     Index Precipitation: 3.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 52.83
+     Index Precipitation: 3.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 15.88
+     Index Precipitation: 3.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.27
+     Index Precipitation: 3.36
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 3.757
+     Initial Loss: 25.0
+     Constant Loss Rate: 1.241
+
+     Transform: SCS
+     Lag: 1426
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.03058
+     Monthly rate: 0.02754
+     Monthly rate: 0.02481
+     Monthly rate: 0.03394
+     Monthly rate: 0.6708
+     Monthly rate: 1.169
+     Monthly rate: 1.225
+     Monthly rate: 3.138
+     Monthly rate: 3.913
+     Monthly rate: 3.001
+     Monthly rate: 2.015
+     Monthly rate: 0.94
+End:
+
+Subbasin: SB15
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.464037882454296
+     Longitude Degrees: 89.52921644825464
+     Canvas X: 152826.0641821859
+     Canvas Y: 3028704.93861524
+     Area: 131.85
+     Downstream: J20
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 30.89
+     Index Precipitation: 2.01
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 54.2
+     Index Precipitation: 5.74
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 14.56
+     Index Precipitation: 18.48
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.35
+     Index Precipitation: 30.13
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 3.757
+     Initial Loss: 25.0
+     Constant Loss Rate: 1.241
+
+     Transform: SCS
+     Lag: 1426
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.03058
+     Monthly rate: 0.02754
+     Monthly rate: 0.02481
+     Monthly rate: 0.03394
+     Monthly rate: 0.6708
+     Monthly rate: 1.169
+     Monthly rate: 1.225
+     Monthly rate: 3.138
+     Monthly rate: 3.913
+     Monthly rate: 3.001
+     Monthly rate: 2.015
+     Monthly rate: 0.94
+End:
+
+Junction: J20
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:45:25
+     Canvas X: 161428.05916266335
+     Canvas Y: 3033698.164695542
+     Downstream: R20
+End:
+
+Reach: R20
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 159778.05916266335
+     Canvas Y: 3026828.164695542
+     From Canvas X: 161428.05916266335
+     From Canvas Y: 3033698.164695542
+     Downstream: J8
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.79
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB17
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.30637992551309
+     Longitude Degrees: 89.65336591331295
+     Canvas X: 168757.82771920573
+     Canvas Y: 3024811.555371067
+     Area: 140.26
+     Downstream: J8
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.4
+     Percent of Subbasin: 25.76
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3880.15
+     Percent of Subbasin: 57.45
+     Index Precipitation: 1.17
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5234.85
+     Percent of Subbasin: 16.51
+     Index Precipitation: 1.19
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6589.6
+     Percent of Subbasin: 0.28
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 3.757
+     Initial Loss: 25.0
+     Constant Loss Rate: 1.241
+
+     Transform: SCS
+     Lag: 1426
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.03058
+     Monthly rate: 0.02754
+     Monthly rate: 0.02481
+     Monthly rate: 0.03394
+     Monthly rate: 0.6708
+     Monthly rate: 1.169
+     Monthly rate: 1.225
+     Monthly rate: 3.138
+     Monthly rate: 3.913
+     Monthly rate: 3.001
+     Monthly rate: 2.015
+     Monthly rate: 0.94
+End:
+
+Junction: J8
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:28:14
+     Canvas X: 159778.05916266335
+     Canvas Y: 3026828.164695542
+     Downstream: R8
+End:
+
+Reach: R8
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 158278.05916266335
+     Canvas Y: 3025898.164695542
+     From Canvas X: 159778.05916266335
+     From Canvas Y: 3026828.164695542
+     Downstream: J9
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.6575
+     Muskingum x: 0.2
+     Muskingum Steps: 3
+     Channel Loss: None
+End:
+
+Junction: J9
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:30:15
+     Canvas X: 158278.05916266335
+     Canvas Y: 3025898.164695542
+     Downstream: R9
+End:
+
+Reach: R9
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 155878.05916266335
+     Canvas Y: 3018908.164695542
+     From Canvas X: 158278.05916266335
+     From Canvas Y: 3025898.164695542
+     Downstream: J10
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 2.041
+     Muskingum x: 0.2
+     Muskingum Steps: 10
+     Channel Loss: None
+End:
+
+Subbasin: SB9
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:05:54
+     Latitude Degrees:  27.321970121855973
+     Longitude Degrees: 89.54295901332861
+     Canvas X: 157870.31591571998
+     Canvas Y: 3026838.431067756
+     Area: 151.20
+     Observed Hydrograph Gage: Damchu
+     Downstream: J10
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2249.0
+     Percent of Subbasin: 29.07
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 2737.0
+     Percent of Subbasin: 37.06
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 3225.0
+     Percent of Subbasin: 27.09
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 3713.0
+     Percent of Subbasin: 6.78
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 3.757
+     Initial Loss: 25.0
+     Constant Loss Rate: 1.241
+
+     Transform: SCS
+     Lag: 1426
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.03058
+     Monthly rate: 0.02754
+     Monthly rate: 0.02481
+     Monthly rate: 0.03394
+     Monthly rate: 0.04644
+     Monthly rate: 0.05843
+     Monthly rate: 0.07351
+     Monthly rate: 0.06568
+     Monthly rate: 0.05869
+     Monthly rate: 0.05096
+     Monthly rate: 0.04424
+     Monthly rate: 0.03678
+End:
+
+Junction: J10
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 12:15:28
+     Canvas X: 155878.05916266335
+     Canvas Y: 3018908.164695542
+     Computation Point: Yes
+     Observed Hydrograph Gage: Damchu
+     Downstream: R10
+End:
+
+Reach: R10
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 154588.05916266335
+     Canvas Y: 3012128.164695542
+     From Canvas X: 155878.05916266335
+     From Canvas Y: 3018908.164695542
+     Observed Hydrograph Gage: Damchu
+     Downstream: J11
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.773
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB19
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.513675994415618
+     Longitude Degrees: 89.19664664363269
+     Canvas X: 124220.01912108641
+     Canvas Y: 3049098.9033654854
+     Area: 132.48
+     Downstream: J13
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2339.4
+     Percent of Subbasin: 23.9
+     Index Precipitation: 26.7
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3322.15
+     Percent of Subbasin: 43.09
+     Index Precipitation: 24.55
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 4304.85
+     Percent of Subbasin: 29.88
+     Index Precipitation: 28.3
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 5287.6
+     Percent of Subbasin: 3.13
+     Index Precipitation: 34.23
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 11.27
+     Initial Loss: 10.0
+     Constant Loss Rate: 9.051
+
+     Transform: SCS
+     Lag: 1804
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.179
+     Monthly rate: 0.98
+     Monthly rate: 0.8827
+     Monthly rate: 1.208
+     Monthly rate: 2.065
+     Monthly rate: 3.292
+     Monthly rate: 6.757
+     Monthly rate: 7.206
+     Monthly rate: 5.568
+     Monthly rate: 3.022
+     Monthly rate: 1.968
+     Monthly rate: 1.636
+End:
+
+Junction: J13
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:33:18
+     Canvas X: 124888.05916266335
+     Canvas Y: 3040778.164695542
+     Downstream: R13
+End:
+
+Reach: R13
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 133408.05916266335
+     Canvas Y: 3032828.164695542
+     From Canvas X: 124888.05916266335
+     From Canvas Y: 3040778.164695542
+     Downstream: J14
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.993
+     Muskingum x: 0.2
+     Muskingum Steps: 9
+     Channel Loss: None
+End:
+
+Subbasin: SB20
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.4335557218517
+     Longitude Degrees: 89.21310078647323
+     Canvas X: 125575.74922553958
+     Canvas Y: 3040163.170334692
+     Area: 191.52
+     Observed Hydrograph Gage: Haa
+     Downstream: J14
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.9
+     Percent of Subbasin: 32.07
+     Index Precipitation: 15.33
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3881.65
+     Percent of Subbasin: 51.56
+     Index Precipitation: 18.91
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5237.35
+     Percent of Subbasin: 16.08
+     Index Precipitation: 18.91
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6593.1
+     Percent of Subbasin: 0.29
+     Index Precipitation: 29.94
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 11.27
+     Initial Loss: 10.0
+     Constant Loss Rate: 9.051
+
+     Transform: SCS
+     Lag: 1804
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.179
+     Monthly rate: 0.98
+     Monthly rate: 0.8827
+     Monthly rate: 1.208
+     Monthly rate: 2.065
+     Monthly rate: 3.292
+     Monthly rate: 6.757
+     Monthly rate: 7.206
+     Monthly rate: 5.568
+     Monthly rate: 3.022
+     Monthly rate: 1.968
+     Monthly rate: 1.636
+End:
+
+Junction: J14
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 12:15:40
+     Canvas X: 133408.05916266335
+     Canvas Y: 3032828.164695542
+     Computation Point: Yes
+     Observed Hydrograph Gage: Haa
+     Downstream: R14
+End:
+
+Reach: R14
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 133768.05916266335
+     Canvas Y: 3022388.164695542
+     From Canvas X: 133408.05916266335
+     From Canvas Y: 3032828.164695542
+     Observed Hydrograph Gage: Haa
+     Downstream: J15
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 2.567
+     Muskingum x: 0.2
+     Muskingum Steps: 12
+     Channel Loss: None
+End:
+
+Subbasin: SB21
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.32301061935715
+     Longitude Degrees: 89.26437964861935
+     Canvas X: 130281.96024036907
+     Canvas Y: 3027749.800180272
+     Area: 223.98
+     Downstream: J15
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.9
+     Percent of Subbasin: 32.58
+     Index Precipitation: 2.69
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3881.65
+     Percent of Subbasin: 51.59
+     Index Precipitation: 5.85
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5237.35
+     Percent of Subbasin: 15.55
+     Index Precipitation: 5.11
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6593.1
+     Percent of Subbasin: 0.28
+     Index Precipitation: 9.31
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 24.05
+     Initial Loss: 3.5
+     Constant Loss Rate: 2.487
+
+     Transform: SCS
+     Lag: 9010
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.319
+     Monthly rate: 1.188
+     Monthly rate: 1.07
+     Monthly rate: 1.464
+     Monthly rate: 2.004
+     Monthly rate: 8.067
+     Monthly rate: 10.15
+     Monthly rate: 9.068
+     Monthly rate: 8.103
+     Monthly rate: 7.035
+     Monthly rate: 1.527
+     Monthly rate: 1.27
+End:
+
+Junction: J15
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:33:41
+     Canvas X: 133768.05916266335
+     Canvas Y: 3022388.164695542
+     Downstream: R15
+End:
+
+Reach: R15
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 154108.05916266335
+     Canvas Y: 3012218.164695542
+     From Canvas X: 133768.05916266335
+     From Canvas Y: 3022388.164695542
+     Downstream: J16
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 3.026
+     Muskingum x: 0.2
+     Muskingum Steps: 14
+     Channel Loss: None
+End:
+
+Subbasin: SB22
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.230869553601757
+     Longitude Degrees: 89.38773054813181
+     Canvas X: 142204.08382734156
+     Canvas Y: 3017171.9771945495
+     Area: 225.72
+     Downstream: J16
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2631.75
+     Percent of Subbasin: 16.7
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3957.25
+     Percent of Subbasin: 58.52
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5282.75
+     Percent of Subbasin: 24.29
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6608.25
+     Percent of Subbasin: 0.49
+     Index Precipitation: 1.54
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 24.05
+     Initial Loss: 3.5
+     Constant Loss Rate: 2.487
+
+     Transform: SCS
+     Lag: 9010
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.319
+     Monthly rate: 1.188
+     Monthly rate: 1.07
+     Monthly rate: 1.464
+     Monthly rate: 2.004
+     Monthly rate: 8.067
+     Monthly rate: 10.15
+     Monthly rate: 9.068
+     Monthly rate: 8.103
+     Monthly rate: 7.035
+     Monthly rate: 1.527
+     Monthly rate: 1.27
+End:
+
+Junction: J16
+     Last Modified Date: 11 June 2026
+     Last Modified Time: 10:06:48
+     Canvas X: 154108.05916266335
+     Canvas Y: 3012218.164695542
+     Computation Point: Yes
+     Downstream: R16
+End:
+
+Reach: R16
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 154588.05916266335
+     Canvas Y: 3012128.164695542
+     From Canvas X: 154108.05916266335
+     From Canvas Y: 3012218.164695542
+     Downstream: J11
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 2.976
+     Muskingum x: 0.2
+     Muskingum Steps: 14
+     Channel Loss: None
+End:
+
+Subbasin: SB10
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.238582098001004
+     Longitude Degrees: 89.52320907791295
+     Canvas X: 155656.86206274465
+     Canvas Y: 3017646.5292223617
+     Area: 93.722
+     Downstream: J11
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2618.6
+     Percent of Subbasin: 13.23
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3947.85
+     Percent of Subbasin: 60.02
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5277.15
+     Percent of Subbasin: 26.22
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6606.4
+     Percent of Subbasin: 0.53
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 24.05
+     Initial Loss: 3.5
+     Constant Loss Rate: 2.487
+
+     Transform: SCS
+     Lag: 9010
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.319
+     Monthly rate: 1.188
+     Monthly rate: 1.07
+     Monthly rate: 1.464
+     Monthly rate: 2.004
+     Monthly rate: 8.067
+     Monthly rate: 10.15
+     Monthly rate: 9.068
+     Monthly rate: 8.103
+     Monthly rate: 7.035
+     Monthly rate: 1.527
+     Monthly rate: 1.27
+End:
+
+Junction: J11
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:30:53
+     Canvas X: 154588.05916266335
+     Canvas Y: 3012128.164695542
+     Downstream: R11
+End:
+
+Reach: R11
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 155968.05916266335
+     Canvas Y: 3011078.164695542
+     From Canvas X: 154588.05916266335
+     From Canvas Y: 3012128.164695542
+     Downstream: J12
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.4746
+     Muskingum x: 0.2
+     Muskingum Steps: 2
+     Channel Loss: None
+End:
+
+Subbasin: SB18
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:06:36
+     Latitude Degrees:  27.210381615100278
+     Longitude Degrees: 89.62856747556509
+     Canvas X: 164481.66782296693
+     Canvas Y: 3014710.256026284
+     Area: 94.657
+     Downstream: J21
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2796.25
+     Percent of Subbasin: 30.63
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 4074.75
+     Percent of Subbasin: 57.26
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5353.25
+     Percent of Subbasin: 11.83
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6631.75
+     Percent of Subbasin: 0.28
+     Index Precipitation: 1.14
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 24.05
+     Initial Loss: 3.5
+     Constant Loss Rate: 1.72
+
+     Transform: SCS
+     Lag: 7080
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 0.1534
+     Monthly rate: 0.1382
+     Monthly rate: 0.1244
+     Monthly rate: 0.1703
+     Monthly rate: 0.233
+     Monthly rate: 0.9379
+     Monthly rate: 1.18
+     Monthly rate: 1.054
+     Monthly rate: 0.9421
+     Monthly rate: 0.8179
+     Monthly rate: 0.1775
+     Monthly rate: 0.1476
+End:
+
+Junction: J21
+     Last Modified Date: 11 June 2026
+     Last Modified Time: 09:18:54
+     Canvas X: 159538.05916266335
+     Canvas Y: 3011918.164695542
+     Computation Point: Yes
+     Downstream: R21
+End:
+
+Reach: R21
+     Last Modified Date: 9 July 2026
+     Last Modified Time: 05:39:18
+     Canvas X: 155968.05916266335
+     Canvas Y: 3011078.164695542
+     From Canvas X: 159538.05916266335
+     From Canvas Y: 3011918.164695542
+     Downstream: J12
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 0.6
+     Muskingum x: 0.2
+     Muskingum Steps: 3
+     Channel Loss: None
+End:
+
+Junction: J12
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:32:24
+     Canvas X: 155968.05916266335
+     Canvas Y: 3011078.164695542
+     Downstream: R12
+End:
+
+Reach: R12
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:37:40
+     Canvas X: 156178.05916266335
+     Canvas Y: 3003488.164695542
+     From Canvas X: 155968.05916266335
+     From Canvas Y: 3011078.164695542
+     Observed Hydrograph Gage: Updated data_Chhukha
+     Downstream: Sink-1
+
+     Route: Muskingum
+     Initial Variable: Combined Inflow
+     Muskingum K: 1.804
+     Muskingum x: 0.2
+     Muskingum Steps: 8
+     Channel Loss: None
+End:
+
+Subbasin: SB23
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:37:18
+     Latitude Degrees:  27.153926888338685
+     Longitude Degrees: 89.54302091462606
+     Canvas X: 156816.85912427015
+     Canvas Y: 3014130.4916255185
+     Area: 80.740
+     Observed Hydrograph Gage: Updated data_Chhukha
+     Downstream: Sink-1
+
+     Discretization: None
+     File: Chukka_2_Modified.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Begin Snow: Temperature Index
+
+     Elevation Band: Band 1
+     Band Elevation: 2525.9
+     Percent of Subbasin: 33.54
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 2
+     Band Elevation: 3881.65
+     Percent of Subbasin: 52.88
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 3
+     Band Elevation: 5237.35
+     Percent of Subbasin: 13.35
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Elevation Band: Band 4
+     Band Elevation: 6593.1
+     Percent of Subbasin: 0.23
+     Index Precipitation: 1.05
+     Cumulative Interception: 0
+     Initial Cold Content: 0
+     Cold Content ATI: 0
+     Liquid Water Content: 0
+     Melt Rate ATI: 0
+     Snow Water Equivalent: 0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Ground Melt Method: Fixed Value
+
+     End Elevation Band:
+
+     Base Temperature: 0.0
+     Snow vs Rain Temperature: 2.78
+     Dry Melt Rain Rate Limit: 2.54
+     Cold Content ATI Snow Rate Limit: 2
+     Cold Content ATI Decay Factor: 0.4
+     Melt Rate ATI Decay Factor: 0.0
+     Tree Line Elevation: 3048
+     Interception Capacity: 0.0
+     Liquid Water Holding Capacity: 5.0
+     Ground Melt Method: Fixed Value
+     Ground Melt Rate: 0.0
+     Dry Melt Rate Method: Fixed Value
+     Dry Melt Rate: 4.57
+     Wet Melt Method: Fixed Value
+     Rain Melt Rate: 4.57
+
+     Melt Rate ATI-Cold Rate Table Name: Table 1
+     End Snow:
+
+     Surface: None
+
+     LossRate: Initial+Constant
+     Percent Impervious Area: 24.05
+     Initial Loss: 3.5
+     Constant Loss Rate: 2.487
+
+     Transform: SCS
+     Lag: 9010
+     Unitgraph Type: STANDARD
+
+     Baseflow: Monthly Constant
+     Monthly rate: 1.319
+     Monthly rate: 1.188
+     Monthly rate: 1.07
+     Monthly rate: 1.464
+     Monthly rate: 2.004
+     Monthly rate: 8.067
+     Monthly rate: 10.15
+     Monthly rate: 9.068
+     Monthly rate: 8.103
+     Monthly rate: 7.035
+     Monthly rate: 1.527
+     Monthly rate: 1.27
+End:
+
+Sink: Sink-1
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 07:39:38
+     Canvas X: 156178.05916266335
+     Canvas Y: 3003488.164695542
+     Computation Point: Yes
+     Observed Hydrograph Gage: Updated data_Chhukha
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     Element Layer:
+          Name: Reaches
+          Layer shown: Yes
+     End Layer:
+     2D Connection Layer:
+          Layer shown: No
+     End Layer:
+     Map Layer:
+          Filename: Chukka_2_Modified.sqlite
+          Layer:13
+          Display name: Centroidal Flowpath
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: Chukka_2_Modified.sqlite
+          Layer:12
+          Display name: Centroid
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: No
+     End Layer:
+     Map Layer:
+          Filename: Chukka_2_Modified.sqlite
+          Layer:11
+          Display name: Longest Flowpath
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Element Layer:
+          Name: Subbasins
+          Layer shown: Yes
+     End Layer:
+     Discretization Layer:
+          Layer shown: No
+     End Layer:
+     Breakpoint Layer:
+          Layer shown: Yes
+     End Layer:
+     Base Layer:
+          Name: Identified Streams
+          Layer shown: Yes
+          Properties Filename: maps\streams1754101552026.xml
+     End Layer:
+     Base Layer:
+          Name: Flow Accumulation
+          Layer shown: Yes
+          Properties Filename: maps\flowaccum1754101552026.xml
+     End Layer:
+     Base Layer:
+          Name: Flow Direction
+          Layer shown: No
+          Properties Filename: maps\flowdir1754101552026.xml
+     End Layer:
+     Base Layer:
+          Name: Sink Locations
+          Layer shown: No
+          Properties Filename: maps\sinklocs1754101552026.xml
+     End Layer:
+     Base Layer:
+          Name: Sink Fill
+          Layer shown: No
+          Properties Filename: maps\sinkfill1754101552026.xml
+     End Layer:
+     Base Layer:
+          Name: Terrain
+          Layer shown: No
+          Properties Filename: maps\elevation1754101552026.xml
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["UTM_ZONE_46N_Wgs84",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4326"]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",93],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+     Terrain: Terrain 1
+     Threshold: 200
+     Break Point: Haa
+          X Coordinate: 133580.0011115349
+          Y Coordinate: 3033164.3564730743
+     End Break Point:
+     Break Point: Bondey, Paro
+          X Coordinate: 147177.55696066568
+          Y Coordinate: 3034487.2893024376
+     End Break Point:
+     Break Point: Lungtenphu
+          X Coordinate: 170075.1996425175
+          Y Coordinate: 3040286.343238146
+     End Break Point:
+     Break Point: Damchhu
+          X Coordinate: 155878.3792551158
+          Y Coordinate: 3018910.6988555035
+     End Break Point:
+     Break Point: Naja,Haa
+          X Coordinate: 154078.05916266335
+          Y Coordinate: 3012248.164695542
+     End Break Point:
+     Break Point: Tanalung
+          X Coordinate: 159568.05916266335
+          Y Coordinate: 3011918.164695542
+     End Break Point:
+     Break Point: Chimkoti/Chukha Dam
+          X Coordinate: 156386.32069166837
+          Y Coordinate: 3003296.041633697
+     End Break Point:
+     reach_prefix: R
+     junction_insert: true
+     junction_prefix: J
+     subbasin_prefix: SB
+End:
+
+Basin Schematic Properties:
+     Last View N: 3088129.5349005237
+     Last View S: 3000254.65910005
+     Last View W: 105336.97914524157
+     Last View E: 182348.20271763427
+     Maximum View N: 3077824.436768342
+     Maximum View S: 3003488.164695542
+     Maximum View W: 124220.01912108641
+     Maximum View E: 171598.634305254
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:
+
+Computation Point: J6
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J19
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J10
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J14
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J16
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J21
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: Sink-1
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 

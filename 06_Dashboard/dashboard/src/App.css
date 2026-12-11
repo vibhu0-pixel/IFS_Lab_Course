@@ -1,0 +1,21 @@
+/* The look of the page. */
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+
+header { display: flex; align-items: center; gap: 20px; padding: 12px 20px; background: #1f4e79; color: white; }
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 15px; margin: 0 0 8px 0; }
+
+.status { padding: 4px 12px; border-radius: 12px; font-weight: bold; }
+.status.normal { background: #2e7d32; }
+.status.warning { background: #f9a825; color: black; }
+.status.danger { background: #c62828; }
+
+/* two columns: the map on the left (both rows), the chart and the table on the right */
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px; }
+.box { background: white; border-radius: 6px; padding: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15); }
+.box.map { grid-row: span 2; }
+.map-area { height: 560px; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 6px; text-align: right; }
+th:first-child, td:first-child { text-align: left; }

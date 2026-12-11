@@ -1,0 +1,29 @@
+Paired Data Manager: Chukka
+     Version: 4.13
+     Filepath Separator: \
+End:
+
+Table: Table 1
+     Table Type: ATI-Cold Rate
+     Last Modified Date: 7 October 2024
+     Last Modified Time: 14:09:50
+     X-Units: DEGC-D
+     Y-Units: MM/DEG-D
+     Use External DSS File: NO
+     DSS File: Chukka.dss
+     Pathname: //Table 1/ATI-COLDRATE///TABLE/
+     Interpolation: Linear Interpolation
+End:
+
+Table: Table 1
+     Table Type: ATI-Melt Rate
+     Last Modified Date: 20 May 2026
+     Last Modified Time: 09:18:30
+     X-Units: DEGC-D
+     Y-Units: MM/DEG-D
+     Use External DSS File: NO
+     DSS File: Chukka.dss
+     Pathname: //Table 1/ATI-MELTRATE///TABLE/
+     Interpolation: Linear Interpolation
+End:
+

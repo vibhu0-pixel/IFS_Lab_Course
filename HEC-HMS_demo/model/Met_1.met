@@ -1,0 +1,327 @@
+Meteorology: Met 1
+     Last Modified Date: 10 June 2026
+     Last Modified Time: 17:18:59
+     Version: 4.13
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Specified Average
+     Air Temperature Method: Gage
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: No Evapotranspiration
+     Use Basin Model: Chukka-2 Modified
+End:
+
+Precip Method Parameters: Specified Average
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:40:11
+     Allow Depth Override: No
+End:
+
+Air Temperature Method Parameters: Gage
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:44:32
+End:
+
+Subbasin: SB2
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-2
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-2
+     End Air Temperature: 
+End:
+
+Subbasin: SB1
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:40:11
+     Gage: PPT SB-1
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-1
+     End Air Temperature: 
+End:
+
+Subbasin: SB4
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-4
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-4
+     End Air Temperature: 
+End:
+
+Subbasin: SB3
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-3
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-3
+     End Air Temperature: 
+End:
+
+Subbasin: SB6
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-6
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-6
+     End Air Temperature: 
+End:
+
+Subbasin: SB5
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-5
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-5
+     End Air Temperature: 
+End:
+
+Subbasin: SB8
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-8
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-8
+     End Air Temperature: 
+End:
+
+Subbasin: SB21
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-21
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-21
+     End Air Temperature: 
+End:
+
+Subbasin: SB10
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-10
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-10
+     End Air Temperature: 
+End:
+
+Subbasin: SB7
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-7
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-7
+     End Air Temperature: 
+End:
+
+Subbasin: SB11
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-11
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-11
+     End Air Temperature: 
+End:
+
+Subbasin: SB22
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-22
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-22
+     End Air Temperature: 
+End:
+
+Subbasin: SB9
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-9
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-9
+     End Air Temperature: 
+End:
+
+Subbasin: SB20
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-20
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-20
+     End Air Temperature: 
+End:
+
+Subbasin: SB18
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-18
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-18
+     End Air Temperature: 
+End:
+
+Subbasin: SB19
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-19
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-19
+     End Air Temperature: 
+End:
+
+Subbasin: SB16
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-16
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-16
+     End Air Temperature: 
+End:
+
+Subbasin: SB17
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-17
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-17
+     End Air Temperature: 
+End:
+
+Subbasin: SB14
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-14
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-14
+     End Air Temperature: 
+End:
+
+Subbasin: SB15
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-15
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-15
+     End Air Temperature: 
+End:
+
+Subbasin: SB12
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-12
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-12
+     End Air Temperature: 
+End:
+
+Subbasin: SB23
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-23
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-23
+     End Air Temperature: 
+End:
+
+Subbasin: SB13
+     Last Modified Date: 9 June 2026
+     Last Modified Time: 09:42:00
+     Gage: PPT SB-13
+
+     Begin Air Temperature: Gage
+     Lapse Rate Method: Fixed
+     Lapse Rate: 6.5
+     End Lapse Rate Method:
+     Temperature Gage Name: Temp SB-13
+     End Air Temperature: 
+End:

@@ -1,0 +1,27 @@
+Project: Chukka
+     Description: Chukka Hydropower Catchment Model - Forecast Mode
+     Version: 4.13
+     Filepath Separator: \
+     DSS File Name: Chukka.dss
+     Time Zone ID: Asia/Calcutta
+End:
+
+Precipitation: Met 1
+     Filename: Met_1.met
+     Description: 
+     Last Modified Date: 10 June 2026
+     Last Modified Time: 17:18
+End:
+
+Basin: Chukka-2 Modified
+     Filename: Chukka_2_Modified.basin
+     Description: 
+     Last Modified Date: 4 June 2026
+     Last Modified Time: 06:58
+End:
+
+Control: Forecast
+     FileName: Control_1.control
+     Description: 
+End:
+

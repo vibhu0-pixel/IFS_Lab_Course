@@ -1,0 +1,133 @@
+Run: Run 1
+     Default Description: Yes
+     Log File: Run_1.log
+     DSS File: Run_1.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 17 August 2026
+     Last Modified Time: 09:02:27
+     Last Execution Date: 10 December 2026
+     Last Execution Time: 16:02:37
+     Basin: Chukka-2 Modified
+     Precip: Met 1
+     Control: Forecast
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+          Element Start: SB2
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB2
+          Element Start: SB1
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB1
+          Element Start: SB4
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB4
+          Element Start: SB3
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB3
+          Element Start: SB6
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB6
+          Element Start: SB5
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB5
+          Element Start: SB10
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB10
+          Element Start: SB21
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB21
+          Element Start: SB8
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB8
+          Element Start: SB22
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB22
+          Element Start: SB11
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB11
+          Element Start: SB7
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB7
+          Element Start: SB20
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB20
+          Element Start: SB9
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB9
+          Element Start: SB18
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB18
+          Element Start: SB19
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB19
+          Element Start: SB16
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB16
+          Element Start: SB17
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB17
+          Element Start: SB14
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB14
+          Element Start: SB15
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB15
+          Element Start: SB23
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB23
+          Element Start: SB12
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB12
+          Element Start: SB13
+               DAILY_AVERAGE_TEMPERATURE:Daily Average Temperature,1 Day
+               DAILY_MINIMUM_TEMPERATURE:Daily Minimum Temperature,1 Day
+               DAILY_MAXIMUM_TEMPERATURE:Daily Maximum Temperature,1 Day
+          Element End: SB13
+     Time Series Results Manager End:
+End:
+

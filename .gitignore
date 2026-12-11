@@ -1,0 +1,31 @@
+# What goes on GitHub: README.md, requirements.txt, the notebooks, data/, 06_Dashboard/, HEC-HMS_demo/.
+# Everything below stays on this PC only.
+
+# Our own folders: course notes, slides, the client report, the builders and raw samples
+# (raw_samples and labs_tools/old_docs hold real NCHM files: never on GitHub)
+/notes/
+/slides/
+/reference/
+/labs_tools/
+/CLAUDE.md
+
+# Made on each PC
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+dist/
+*.db
+executed_*.ipynb
+test_*.ipynb
+
+# Made by the HEC-HMS demo when it runs
+/HEC-HMS_demo/runs/
+/HEC-HMS_demo/files/
+/HEC-HMS_demo/model_gui/
+
+# Windows and editors
+Thumbs.db
+desktop.ini
+.vscode/

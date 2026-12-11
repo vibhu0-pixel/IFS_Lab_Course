@@ -1,0 +1,11 @@
+# Installed in README step 5:  python -m pip install -r requirements.txt
+# (Colab has the first five; Lab 05 installs fastapi itself if Colab lacks it.)
+
+ipykernel      # lets VS Code run the notebooks in .venv
+pandas         # tables
+matplotlib     # charts
+seaborn        # nicer charts: heatmaps, matrix plots
+geopandas      # maps
+fastapi        # Lab 05: an API
+httpx2         # Lab 05: calls the API in the notebook
+uvicorn        # Lab 05: the optional real web server

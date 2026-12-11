@@ -1,0 +1,813 @@
+Gage Manager: Chukka
+     Gage Manager: Chukka
+     Version: 4.13
+     Filepath Separator: \
+End: 
+
+Gage: Haa
+     Gage: Haa
+     Gage Type: Flow
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:26:35
+     Latitude Degrees: 27.3699
+     Longitude Degrees: 89.2944
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Haa/FLOW//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Bongde Paro
+     Gage: Bongde Paro
+     Gage Type: Flow
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 12:35:18
+     Latitude Degrees: 27.3884
+     Longitude Degrees: 89.4329
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Bongde Paro/FLOW//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 2015, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-22
+     Gage: Temp SB-22
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:24
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-22/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-23
+     Gage: Temp SB-23
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:25
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-23/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-20
+     Gage: Temp SB-20
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:24
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-20/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-21
+     Gage: Temp SB-21
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:16:24
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-21/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-5
+     Gage: PPT SB-5
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:13
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-5/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-6
+     Gage: PPT SB-6
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:15
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-6/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-7
+     Gage: PPT SB-7
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 12:34:11
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-7/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-8
+     Gage: PPT SB-8
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:20
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-8/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-1
+     Gage: PPT SB-1
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:25
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-1/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-2
+     Gage: PPT SB-2
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:47
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-2/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-3
+     Gage: PPT SB-3
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:02
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-3/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-4
+     Gage: PPT SB-4
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:10
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-4/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-9
+     Gage: PPT SB-9
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:24
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-9/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-19
+     Gage: Temp SB-19
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:23
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-19/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-17
+     Gage: Temp SB-17
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:23
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-17/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-18
+     Gage: Temp SB-18
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:15:39
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-18/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-15
+     Gage: Temp SB-15
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:20
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-15/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-16
+     Gage: Temp SB-16
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:22
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-16/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-13
+     Gage: Temp SB-13
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:19
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-13/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-14
+     Gage: Temp SB-14
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:22
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-14/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-11
+     Gage: Temp SB-11
+     Gage Type: Temperature
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:34:48
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-11/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-12
+     Gage: Temp SB-12
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:18
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-12/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Damchu
+     Gage: Damchu
+     Gage Type: Flow
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 12:35:00
+     Latitude Degrees: 27.2503
+     Longitude Degrees: 89.5251
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Damchu/FLOW//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 July 2002, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-10
+     Gage: Temp SB-10
+     Gage Type: Temperature
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:34:41
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-10/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-7
+     Gage: Temp SB-7
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:26
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-7/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-6
+     Gage: Temp SB-6
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:16:48
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-6/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-5
+     Gage: Temp SB-5
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:16:44
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-5/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-4
+     Gage: Temp SB-4
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:25
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-4/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-3
+     Gage: Temp SB-3
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:16:37
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-3/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-2
+     Gage: Temp SB-2
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:15:46
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-2/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-1
+     Gage: Temp SB-1
+     Gage Type: Temperature
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:34:39
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-1/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-9
+     Gage: Temp SB-9
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:38:39
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-9/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Temp SB-8
+     Gage: Temp SB-8
+     Gage Type: Temperature
+     Last Modified Date: 15 June 2026
+     Last Modified Time: 06:17:27
+     Reference Height Units: Meters
+     Reference Height: 2
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Temp SB-8/TEMPERATURE//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-19
+     Gage: PPT SB-19
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:44
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-19/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-18
+     Gage: PPT SB-18
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:39
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-18/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-17
+     Gage: PPT SB-17
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:36
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-17/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-16
+     Gage: PPT SB-16
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:33
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-16/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-15
+     Gage: PPT SB-15
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:31
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-15/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-14
+     Gage: PPT SB-14
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:29
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-14/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-13
+     Gage: PPT SB-13
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:26
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-13/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-12
+     Gage: PPT SB-12
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:22
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-12/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-11
+     Gage: PPT SB-11
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:34
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-11/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-10
+     Gage: PPT SB-10
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:27
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-10/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: Lungtenphu
+     Gage: Lungtenphu
+     Gage Type: Flow
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:26:39
+     Latitude Degrees: 27.4464
+     Longitude Degrees: 89.6584
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //Lungtenphu/FLOW//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 22 April 1991, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-23
+     Gage: PPT SB-23
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:32:00
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-23/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-22
+     Gage: PPT SB-22
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:57
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-22/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-21
+     Gage: PPT SB-21
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:53
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-21/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: PPT SB-20
+     Gage: PPT SB-20
+     Gage Type: Precipitation
+     Last Modified Date: 3 July 2026
+     Last Modified Time: 07:31:50
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: Forecast.dss
+     Pathname: //PPT SB-20/PRECIP-INC//1HOUR/GAGE/
+     Variant: Variant-1
+       Start Time: 1 January 1996, 00:00
+       End Time: 31 December 2025, 00:00
+     End Variant: Variant-1
+End: 
