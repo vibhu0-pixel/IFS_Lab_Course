@@ -8,6 +8,9 @@
 /reference/
 /labs_tools/
 /CLAUDE.md
+/CIFS_hosting_plan.md
+/push_change_CIFS.md
+/site_cifs/
 
 # Made on each PC
 .venv/
@@ -22,8 +25,6 @@ test_*.ipynb
 
 # Made by the HEC-HMS demo when it runs
 /HEC-HMS_demo/runs/
-/HEC-HMS_demo/files/
-/HEC-HMS_demo/model_gui/
 
 # Windows and editors
 Thumbs.db

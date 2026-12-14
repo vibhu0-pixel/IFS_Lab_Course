@@ -10,7 +10,7 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 | `01_Station_data.ipynb` | Read, fix and plot rain, river and weather-station data; heatmaps and matrix plots; save the readings in a database |
 | `02_Weather_forecast_GFS.ipynb` | Read and plot a weather forecast (GFS); hits, misses and false alarms against the rain gauges; save it in the database |
 | `03_Maps_of_the_basin.ipynb` | Draw maps of the basin; colour each sub-basin by its forecast rain |
-| `HEC-HMS_demo/` | Run the river model (HEC-HMS) on the forecast, by code and by hand; save the river flow in the database. Own PC with HEC-HMS 4.13 only |
+| `HEC-HMS_demo/` | Run the river model (HEC-HMS) on the forecast, by code; save the river flow in the database. Own PC with HEC-HMS 4.13 only |
 | `04_How_good_was_the_forecast.ipynb` | Score the rain and river forecast (NSE, KGE, PBIAS and more) from the database |
 | `05_An_API_on_the_database.ipynb` | Answer questions from the database, and make them a small web API (FastAPI) |
 | `06_Dashboard/` | Run a small web dashboard (map, river flow, rain) on that API. Own PC only |
@@ -139,6 +139,63 @@ python -m pip install -r requirements.txt
 4. Click the first code cell and press `Shift + Enter`.
 
 **Next time:** open VS Code, click **File, Open Recent, chp-labs**, check that the kernel at the top right says `.venv`, and run the cells from the top.
+
+### Step 7. Install Node.js (only for Lab 06, the dashboard)
+
+Node.js runs and builds the small web dashboard of Lab 06. Skip this step if you will not run Lab 06.
+
+**Check first.** You may have Node.js already. In a new PowerShell, type each line:
+
+| Type this | You should see |
+| :-- | :-- |
+| `node --version` | `v20` or higher, for example `v24.11.1` |
+| `npm --version` | `10` or higher, for example `11.6.2` |
+
+- **You see both numbers:** Node.js is installed. You are done with this step.
+- **You see `v18` or lower, or a red error that `node` is not recognized:** install it, as below.
+
+**Install it.**
+
+1. Open <https://nodejs.org> and click the green **LTS** button. It downloads a `.msi` file.
+2. Run it. Click **Next** on every screen. Leave **"Automatically install the necessary tools"** unticked.
+3. At the end, click **Finish**.
+4. Close every PowerShell window and close VS Code. Open them again, so that they see Node.js.
+
+- Node.js brings **npm**: the tool that downloads the dashboard's libraries and builds it.
+
+**Check it.** Type each line in a new PowerShell:
+
+| Type this | You should see |
+| :-- | :-- |
+| `node --version` | `v20` or higher, for example `v24.11.1` |
+| `npm --version` | `10` or higher, for example `11.6.2` |
+| `where.exe node` | `C:\Program Files\nodejs\node.exe` |
+
+**If a check fails:**
+
+- **`node` or `npm` is "not recognized":** close every PowerShell window and VS Code, and open them again. Still not? Run the Node.js installer again.
+- **Red error "running scripts is disabled on this system" when you type `npm`:** type `npm.cmd` instead of `npm`, or type `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` first.
+- **The installer asks for an administrator password you do not have:** ask your IT team to install Node.js LTS, or skip Lab 06.
+
+### Step 8. Install HEC-HMS 4.13 (only for the HEC-HMS demo)
+
+HEC-HMS is the river model. The notebook in `HEC-HMS_demo/` runs it. Skip this step if you will not run the demo. It does not work on Colab.
+
+**Install it.**
+
+1. Open <https://www.hec.usace.army.mil/software/hec-hms/downloads.aspx> and download **HEC-HMS 4.13** for Windows. Take 4.13, not a newer version: the model was made with it.
+2. Run it. Keep the folder it offers: `C:\Program Files\HEC\HEC-HMS\4.13`. Click **Next** on every screen, then **Finish**.
+
+**Check it.** In PowerShell, type:
+
+| Type this | You should see |
+| :-- | :-- |
+| `Test-Path "C:\Program Files\HEC\HEC-HMS\4.13\HEC-HMS.cmd"` | `True` |
+
+**If a check fails:**
+
+- **You see `False`:** HEC-HMS is in another folder, or not installed. Installed somewhere else? In the notebook, give the path: `hms_run.find_hms(r"D:\...\HEC-HMS.cmd")`.
+- **The installer asks for an administrator password you do not have:** ask your IT team to install HEC-HMS 4.13, or skip the demo.
 
 ---
 

@@ -8028,9 +8028,9 @@ a.anchor-link {
   }
 </style>
 </head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><a class="hdr-pill colab" href="https://colab.research.google.com/github/vibhu0-pixel/IFS_Lab_Course/blob/main/01_Station_data.ipynb"><i class="fa-solid fa-play"></i><span class="lbl">Open in Colab</span></a><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="crumb-bar"><div class="cb-in"><button class="cb-toggle" type="button" onclick="ifsToggleMenu()" title="Show or hide the menu" aria-label="Show or hide the menu"><i class="fa-solid fa-bars"></i></button><div class="cb-where"><i class="fa-solid fa-graduation-cap"></i><a href="index.html">Course</a><i class="fa-solid fa-chevron-right"></i><b>01 · Station data</b></div><div class="cb-nav"><details class="cb-print"><summary class="cb-btn"><i class="fa-solid fa-print"></i><span class="lbl">Print / PDF</span><i class="fa-solid fa-caret-down cb-caret"></i></summary><div class="cb-menu"><button type="button" onclick="this.closest('details').open = false; window.print();"><i class="fa-regular fa-file-lines"></i>This chapter</button><a href="print_all.html?print=1" target="_blank"><i class="fa-solid fa-book"></i>Whole module (all chapters)</a><div class="cb-hint">In the print window, choose <b>Save as PDF</b> to get a PDF.</div></div></details><a class="cb-btn" href="setup.html"><i class="fa-solid fa-arrow-left"></i><span class="lbl">Previous</span></a><a class="cb-btn on" href="02_Weather_forecast_GFS.html"><span class="lbl">Next</span><i class="fa-solid fa-arrow-right"></i></a></div></div></div><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><div class="grp">Labs</div><a class="nav-item here" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span><em class="badge">Colab</em></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-The-loggers">1. The loggers</a><a href="#2.-Read-one-logger">2. Read one logger</a><a href="#3.-Draw-it">3. Draw it</a><a href="#4.-Fix-the-clocks">4. Fix the clocks</a><a href="#5.-Rain-per-day">5. Rain per day</a><a href="#6.-When-did-it-rain?">6. When did it rain?</a><a href="#7.-Rain-first,-then-the-river">7. Rain first, then the river</a><a href="#8.-Weather-stations">8. Weather stations</a><a href="#9.-Matrix-plots">9. Matrix plots</a><a href="#10.-Is-the-data-good?">10. Is the data good?</a><a href="#11.-Save-to-the-database">11. Save to the database</a><a href="#What-you-did">What you did</a></div><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span><em class="badge">Colab</em></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span><em class="badge">Colab</em></a><a class="nav-item" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS 1 · Run by code</span><em class="badge warn">own PC</em></a><a class="nav-item" href="HMS_2_Run_by_hand_and_results.html"><i class="ico fa-solid fa-sliders"></i><span class="txt">HEC-HMS 2 · By hand, results</span><em class="badge warn">own PC</em></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span><em class="badge">Colab</em></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span><em class="badge">Colab</em></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span><em class="badge warn">own PC</em></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span><em class="badge warn">own PC</em></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note"><i class="fa-solid fa-circle-info"></i><div>This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> (top right), or use your own PC (see Setup).</div></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><a class="hdr-pill colab" href="https://colab.research.google.com/github/vibhu0-pixel/IFS_Lab_Course/blob/main/01_Station_data.ipynb"><i class="fa-solid fa-play"></i><span class="lbl">Open in Colab</span></a><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="crumb-bar"><div class="cb-in"><button class="cb-toggle" type="button" onclick="ifsToggleMenu()" title="Show or hide the menu" aria-label="Show or hide the menu"><i class="fa-solid fa-bars"></i></button><div class="cb-where"><i class="fa-solid fa-graduation-cap"></i><a href="index.html">Course</a><i class="fa-solid fa-chevron-right"></i><b>01 · Station data</b></div><div class="cb-nav"><details class="cb-print"><summary class="cb-btn"><i class="fa-solid fa-print"></i><span class="lbl">Print / PDF</span><i class="fa-solid fa-caret-down cb-caret"></i></summary><div class="cb-menu"><button type="button" onclick="this.closest('details').open = false; window.print();"><i class="fa-regular fa-file-lines"></i>This chapter</button><a href="print_all.html?print=1" target="_blank"><i class="fa-solid fa-book"></i>Whole module (all chapters)</a><div class="cb-hint">In the print window, choose <b>Save as PDF</b> to get a PDF.</div></div></details><a class="cb-btn" href="setup.html"><i class="fa-solid fa-arrow-left"></i><span class="lbl">Previous</span></a><a class="cb-btn on" href="02_Weather_forecast_GFS.html"><span class="lbl">Next</span><i class="fa-solid fa-arrow-right"></i></a></div></div></div><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><div class="grp">Labs</div><a class="nav-item here" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-The-loggers">1. The loggers</a><a href="#2.-Read-one-logger">2. Read one logger</a><a href="#3.-Draw-it">3. Draw it</a><a href="#4.-Fix-the-clocks">4. Fix the clocks</a><a href="#5.-Rain-per-day">5. Rain per day</a><a href="#6.-When-did-it-rain?">6. When did it rain?</a><a href="#7.-Rain-first,-then-the-river">7. Rain first, then the river</a><a href="#8.-Weather-stations">8. Weather stations</a><a href="#9.-Matrix-plots">9. Matrix plots</a><a href="#10.-Is-the-data-good?">10. Is the data good?</a><a href="#11.-Save-to-the-database">11. Save to the database</a><a href="#What-you-did">What you did</a></div><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span></a><a class="nav-item" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS demo · Run by code</span></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note"><i class="fa-solid fa-circle-info"></i><div>This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> (top right), or use your own PC (see Setup).</div></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9c71409">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50ae95fb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8042,7 +8042,7 @@ a.anchor-link {
 <li><strong>weather stations</strong>: rain, temperature, humidity.</li>
 </ul>
 </li>
-<li>You will read their data, fix their clocks, add up the rain, and draw a storm, heatmaps and matrix plots.</li>
+<li>You will read their data, fix their clocks, add up the rain, and draw the rain event, heatmaps and matrix plots.</li>
 <li>Data: 28 to 31 October 2026. Loggers = real data. Weather stations = made-up sample data.</li>
 <li>Run each cell with <code>Shift + Enter</code>. <strong>Your turn</strong> cells need you to type. <strong>Check</strong> cells tell you if you are right.</li>
 </ul>
@@ -8050,7 +8050,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6fe5b8a6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a8e24ea6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8060,7 +8060,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4e6ab86d">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=84904181">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8110,7 +8110,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7285f845">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=879bc394">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8123,7 +8123,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6c74abba">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=667c185c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8207,7 +8207,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c1352ec">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=499a934b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8220,7 +8220,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0a2b8723">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1461381e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8304,7 +8304,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c49ade7c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=742aa34a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8320,7 +8320,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c5200beb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3adedda7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8357,7 +8357,7 @@ dtype: object</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4c85ff52">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f1c9d307">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8393,7 +8393,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=06550e45">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fb217e91">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8494,7 +8494,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6db1f4fc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0683f9f3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8504,7 +8504,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d079869b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=78ff937f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8519,7 +8519,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f51039d5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3f6119ca">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8529,7 +8529,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=85879980">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5653ec43">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8557,7 +8557,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=144a50fc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ad7b6888">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8572,7 +8572,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=46216685">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=23ccc306">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8585,7 +8585,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=27052b0d">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5761dbd7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8616,7 +8616,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da4ee298">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=140c0849">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8630,7 +8630,7 @@ memory usage: 28.3 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=acf0b608">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1b6a8271">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8672,7 +8672,7 @@ First reading, Bhutan Time:  2026-10-27 20:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c62b44fc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ed33e4e9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8686,7 +8686,7 @@ First reading, Bhutan Time:  2026-10-27 20:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0cb3cd8c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ccd85731">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8719,7 +8719,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=34faa932">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=49e26dee">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8729,7 +8729,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e8a9e901">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c521ba81">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8746,7 +8746,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e9cb4524">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28b22252">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8756,7 +8756,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=da47a18f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a81f9320">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8784,7 +8784,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=17debff1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4e42fb56">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8799,7 +8799,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=14a316b0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2e042136">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8812,7 +8812,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=109f44ab">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d7c6267f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8900,7 +8900,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1ce3ca58">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6e3c0f17">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8929,7 +8929,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d522dbf6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=20f90037">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8939,7 +8939,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=64c2a174">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cd70aae7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8969,7 +8969,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8d5ee41e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a30f0c2d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8979,7 +8979,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=4c425696">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=93a0f512">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8994,7 +8994,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=62c0bcf8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fe14b8c8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9004,7 +9004,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=06ed9bd7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7b23266c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9032,7 +9032,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=eeda20d3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b849f31c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9047,7 +9047,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6b4f1bb7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ba3ece11">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9060,7 +9060,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4527d065">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=21519236">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9149,7 +9149,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9c31ae9f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ad703677">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9189,7 +9189,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2384fac9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=15381b14">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9197,13 +9197,13 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
 <li>28 Oct: dry.</li>
-<li>The storm starts on 29 Oct and rains almost every hour of 30 Oct.</li>
+<li>The rain event starts on 29 Oct and rains almost every hour of 30 Oct.</li>
 </ul>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2c1f8a9c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=039ad66b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9213,7 +9213,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f622acce">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=8597a766">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9228,7 +9228,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=55d0e57e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9365b9fa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9238,7 +9238,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3bcecda6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b0014b9c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9266,7 +9266,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a1a4cc4d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=439baebf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9281,7 +9281,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=383535cd">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f8f1905">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9294,7 +9294,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3218197e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=05ab2620">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9338,7 +9338,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ee910f6e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7140d2f3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9352,7 +9352,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7311b96c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=52dd90c2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9367,7 +9367,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=28bf8104">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=affc7086">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9413,7 +9413,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8bef09d2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da765e35">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9431,7 +9431,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cc31e270">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f023b79b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9535,7 +9535,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ee8967f9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c190ab07">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9549,7 +9549,7 @@ Wettest hour, Bhutan Time:  2026-10-30 05:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=135d4515">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=be96b8db">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9588,7 +9588,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b0199324">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=14b846e6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9598,7 +9598,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3c94f866">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b0714133">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9613,7 +9613,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=01d7056a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c9b4385e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9623,7 +9623,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4e5683a2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6cbf8831">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9651,7 +9651,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d8c92711">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3eab3d35">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9666,7 +9666,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3f4441fc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a05648b1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9676,7 +9676,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a3a2da6b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1913385c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9716,7 +9716,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e10dac15">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c8ed9b7b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9730,7 +9730,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e8236ac7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9709d163">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9743,7 +9743,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=81639b22">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5423273f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9854,7 +9854,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5f6de382">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8783e407">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9868,7 +9868,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=71ee574f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e3b7ad72">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9896,7 +9896,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0907c13c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a7947998">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9911,7 +9911,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da5575a7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6364b15d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9924,7 +9924,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5c51e5b1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2a59ea97">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9956,7 +9956,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aaa8c963">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=289bf625">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9966,7 +9966,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d8acd0d6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=9b8c339a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9981,7 +9981,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2d47a11b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=89ae11fc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9991,7 +9991,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e78eee9a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cabb015c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10021,7 +10021,7 @@ Negative: when it gets warmer, the air gets drier.
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5cce3432">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=da477bfa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10036,7 +10036,7 @@ Negative: when it gets warmer, the air gets drier.
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e9a0f48e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d80c3f1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10046,7 +10046,7 @@ Negative: when it gets warmer, the air gets drier.
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4789aa56">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7c671d87">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10082,7 +10082,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3899c6e0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=68b2a057">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10095,7 +10095,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3cecc505">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cb9d7247">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10124,7 +10124,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=89bab617">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ca4a2239">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10134,7 +10134,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3f964fb6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e41b514e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10149,7 +10149,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8e35f932">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a187d953">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10159,7 +10159,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2b6fdcc0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=35e2358c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10187,7 +10187,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a78be7cf">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ac40f2a7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10202,7 +10202,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=939c4e6e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=861a8a47">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10212,7 +10212,7 @@ Name: count, dtype: int64
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a963d870">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4b9079d7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10247,7 +10247,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fcb4c5fb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5688fb95">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10262,7 +10262,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6f913845">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3885cff9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10277,7 +10277,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c7aa9a93">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=904a3f70">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10387,7 +10387,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=651f4a70">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d73a579e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10417,7 +10417,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6161da26">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5869aa58">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10427,7 +10427,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=31b5f83a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=02885ac4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10523,7 +10523,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0673594b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=56947a25">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10533,7 +10533,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=269a83fc">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=7f3ee844">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10548,7 +10548,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f08de1e8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=34325392">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10558,7 +10558,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a181c3c1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=30502d47">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10587,7 +10587,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5d3880ab">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=23d0f771">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10602,7 +10602,7 @@ Name: water_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=62da1994">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=98e252bd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
