@@ -22,6 +22,10 @@ dist/
 *.db
 executed_*.ipynb
 test_*.ipynb
+valley_copy.csv
+my_charts.png
+era5_catchment.csv
+era5_catchment.xlsx
 
 # Made by the HEC-HMS demo when it runs
 /HEC-HMS_demo/runs/

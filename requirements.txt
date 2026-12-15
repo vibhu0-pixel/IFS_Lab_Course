@@ -1,11 +1,16 @@
 # Installed in README step 5:  python -m pip install -r requirements.txt
-# (Colab has the first five; Lab 05 installs fastapi itself if Colab lacks it.)
+# (Colab has most of these; the Bonus notebook installs xarray/netCDF4/zarr/gcsfs/openpyxl and Lab 05 fastapi itself if Colab lacks them.)
 
 ipykernel      # lets VS Code run the notebooks in .venv
 pandas         # tables
 matplotlib     # charts
 seaborn        # nicer charts: heatmaps, matrix plots
 geopandas      # maps
+xarray         # grids of numbers (NetCDF .nc files, Zarr), Bonus
+netCDF4        # lets xarray read .nc files
+zarr           # Bonus: ERA5 in Zarr format
+gcsfs          # Bonus: reads the public Google Cloud bucket
+openpyxl       # Bonus: saves Excel files
 fastapi        # Lab 05: an API
 httpx2         # Lab 05: calls the API in the notebook
 uvicorn        # Lab 05: the optional real web server

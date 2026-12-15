@@ -7,6 +7,7 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 
 | Notebook | What you do |
 | :-- | :-- |
+| `bonus_python_basic.ipynb` | Bonus: load one day of ERA5 weather over Bhutan from Google Cloud (Zarr, no account), map it, crop it to the catchment with the map file, save it as CSV and Excel; then Python from nothing: lists, loops, functions; read and plot a CSV (pandas, matplotlib), a map file (geopandas) and a NetCDF file (xarray) |
 | `01_Station_data.ipynb` | Read, fix and plot rain, river and weather-station data; heatmaps and matrix plots; save the readings in a database |
 | `02_Weather_forecast_GFS.ipynb` | Read and plot a weather forecast (GFS); hits, misses and false alarms against the rain gauges; save it in the database |
 | `03_Maps_of_the_basin.ipynb` | Draw maps of the basin; colour each sub-basin by its forecast rain |
@@ -134,7 +135,7 @@ python -m pip install -r requirements.txt
 ### Step 6. Open a notebook
 
 1. In PowerShell, inside `C:\chp-labs`, type `code .` If VS Code asks whether you trust the authors, click **Yes**.
-2. Click `01_Station_data.ipynb`.
+2. Click `bonus_python_basic.ipynb` (new to Python) or `01_Station_data.ipynb`.
 3. At the top right, click **Select Kernel**, then **Python Environments**, then **.venv**.
 4. Click the first code cell and press `Shift + Enter`.
 
