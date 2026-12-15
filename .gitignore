@@ -26,6 +26,8 @@ valley_copy.csv
 my_charts.png
 era5_catchment.csv
 era5_catchment.xlsx
+chhukha_rain_gap_filled.csv
+chhukha_rain_gap_filled.xlsx
 
 # Made by the HEC-HMS demo when it runs
 /HEC-HMS_demo/runs/

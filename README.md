@@ -8,6 +8,7 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 | Notebook | What you do |
 | :-- | :-- |
 | `bonus_python_basic.ipynb` | Bonus: load one day of ERA5 weather over Bhutan from Google Cloud (Zarr, no account), map it, crop it to the catchment with the map file, save it as CSV and Excel; then Python from nothing: lists, loops, functions; read and plot a CSV (pandas, matplotlib), a map file (geopandas) and a NetCDF file (xarray) |
+| `Bonus_2.ipynb` | Bonus 2: observed and ERA5 daily rain at Chhukha from one Excel file; find the missing days, one factor per month (observed ÷ ERA5), corrected ERA5, fill the gaps, save all four series |
 | `01_Station_data.ipynb` | Read, fix and plot rain, river and weather-station data; heatmaps and matrix plots; save the readings in a database |
 | `02_Weather_forecast_GFS.ipynb` | Read and plot a weather forecast (GFS); hits, misses and false alarms against the rain gauges; save it in the database |
 | `03_Maps_of_the_basin.ipynb` | Draw maps of the basin; colour each sub-basin by its forecast rain |
