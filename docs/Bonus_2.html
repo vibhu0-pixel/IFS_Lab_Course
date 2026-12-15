@@ -8030,7 +8030,7 @@ a.anchor-link {
 </head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><a class="hdr-pill colab" href="https://colab.research.google.com/github/vibhu0-pixel/IFS_Lab_Course/blob/main/Bonus_2.ipynb"><i class="fa-solid fa-play"></i><span class="lbl">Open in Colab</span></a><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="crumb-bar"><div class="cb-in"><button class="cb-toggle" type="button" onclick="ifsToggleMenu()" title="Show or hide the menu" aria-label="Show or hide the menu"><i class="fa-solid fa-bars"></i></button><div class="cb-where"><i class="fa-solid fa-graduation-cap"></i><a href="index.html">Course</a><i class="fa-solid fa-chevron-right"></i><b>Bonus_2 · ERA5 bias correction</b></div><div class="cb-nav"><details class="cb-print"><summary class="cb-btn"><i class="fa-solid fa-print"></i><span class="lbl">Print / PDF</span><i class="fa-solid fa-caret-down cb-caret"></i></summary><div class="cb-menu"><button type="button" onclick="this.closest('details').open = false; window.print();"><i class="fa-regular fa-file-lines"></i>This chapter</button><a href="print_all.html?print=1" target="_blank"><i class="fa-solid fa-book"></i>Whole module (all chapters)</a><div class="cb-hint">In the print window, choose <b>Save as PDF</b> to get a PDF.</div></div></details><a class="cb-btn" href="bonus.html"><i class="fa-solid fa-arrow-left"></i><span class="lbl">Previous</span></a><a class="cb-btn on" href="01_Station_data.html"><span class="lbl">Next</span><i class="fa-solid fa-arrow-right"></i></a></div></div></div><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><a class="nav-item" href="bonus.html"><i class="ico fa-solid fa-star"></i><span class="txt">Bonus · ERA5 + Python basics</span></a><a class="nav-item here" href="Bonus_2.html"><i class="ico fa-solid fa-scale-balanced"></i><span class="txt">Bonus_2 · ERA5 bias correction</span></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-Read-both-series-from-the-Excel-file">1. Read both series from the Excel file</a><a href="#2.-The-missing-observed-days">2. The missing observed days</a><a href="#3.-One-factor-per-month">3. One factor per month</a><a href="#4.-The-corrected-ERA5">4. The corrected ERA5</a><a href="#5.-Fill-the-gaps">5. Fill the gaps</a><a href="#6.-Save-the-four-series">6. Save the four series</a><a href="#What-you-did">What you did</a></div><div class="grp">Labs</div><a class="nav-item" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span></a><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span></a><a class="nav-item" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS demo · Run by code</span></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note"><i class="fa-solid fa-circle-info"></i><div>This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> (top right), or use your own PC (see Setup).</div></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c8e076f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=19131f75">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8058,7 +8058,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=679afed8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=881af5fc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8068,7 +8068,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bc19dad5">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1ab185ce">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8120,7 +8120,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1f6f13b0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9050fbd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8133,7 +8133,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=34ccce6f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=55497f4d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8229,7 +8229,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6ae965e3">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4283f8ae">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8331,7 +8331,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e1843099">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9cf1d6e3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8435,7 +8435,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9969f672">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=917e566d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8447,7 +8447,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f3acbd8b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cebda99f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8477,7 +8477,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=de075e1c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=03cf1e0c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8490,7 +8490,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7209b150">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ab0c7ff0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8607,7 +8607,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e384225d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e6a84e72">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8619,7 +8619,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=31fb96ed">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=29b211cf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8647,7 +8647,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ea670a0c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d60d0868">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8660,7 +8660,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=11a09654">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=28e6bf49">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8691,7 +8691,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=912b77d8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0c2ccf8c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8704,7 +8704,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8feccabb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a5ae4d8a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8826,7 +8826,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=200ac850">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=355fcd4d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8857,7 +8857,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=318e96e7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e88941dd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8867,7 +8867,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=fa75277b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=66d95a2f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8882,7 +8882,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=52383630">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c483dd38">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8892,7 +8892,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1cc82b58">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=06f5c11d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8920,7 +8920,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9d943bc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0ae255c2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8935,7 +8935,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=994ab3b6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c165ec01">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8949,7 +8949,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f61f767d">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b2e3499a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9085,7 +9085,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=66e30b60">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7c29829b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9112,7 +9112,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=02d1e3c8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=02189fe5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9140,7 +9140,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f6c6618c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d59fa87">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9150,7 +9150,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=7f15866f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3b1314a3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9165,7 +9165,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=81bcedf3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1b14a4fe">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9175,7 +9175,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7563f07a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d0225f22">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9203,7 +9203,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1033e7ee">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7473a532">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9218,7 +9218,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3c3366b8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=077743bf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9231,7 +9231,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=74993152">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1079fe92">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9373,7 +9373,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=385c9ca1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=04bb297d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9385,7 +9385,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=73f9f755">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=869c72d8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9416,7 +9416,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c3a09116">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f0ef7f01">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9429,7 +9429,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ba7131eb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0b626d8c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9466,7 +9466,149 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dfe78a30">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3d2e438f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<ul>
+<li><strong>Statistics, before and after</strong>, on the days where both have a value:<ul>
+<li><strong>mean</strong>: average rain per day (observed: see the line printed above the table)</li>
+<li><strong>bias %</strong>: how much too much (+) or too little (−) rain in total</li>
+<li><strong>MAE</strong>: the average size of the daily error. <strong>RMSE</strong>: the same, but big errors count more. Both in mm per day; 0 = perfect.</li>
+<li><strong>R²</strong>: how well the days go up and down together. 1 = perfect.</li>
+<li><strong>NSE</strong>: like Lab 04. 1 = perfect, 0 = no better than the observed mean, below 0 = worse.</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=af0ad9cd">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">both</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+<span class="n">obs_rain</span> <span class="o">=</span> <span class="n">both</span><span class="p">[</span><span class="s2">"observed"</span><span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">scores</span><span class="p">(</span><span class="n">model</span><span class="p">):</span>
+    <span class="n">error</span> <span class="o">=</span> <span class="n">model</span> <span class="o">-</span> <span class="n">obs_rain</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"mean (mm/day)"</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
+        <span class="s2">"bias (%)"</span><span class="p">:</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">error</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="n">obs_rain</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
+        <span class="s2">"MAE (mm/day)"</span><span class="p">:</span> <span class="n">error</span><span class="o">.</span><span class="n">abs</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
+        <span class="s2">"RMSE (mm/day)"</span><span class="p">:</span> <span class="p">(</span><span class="n">error</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">**</span> <span class="mf">0.5</span><span class="p">,</span>
+        <span class="s2">"R²"</span><span class="p">:</span> <span class="n">obs_rain</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">model</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">,</span>
+        <span class="s2">"NSE"</span><span class="p">:</span> <span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="n">error</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="p">((</span><span class="n">obs_rain</span> <span class="o">-</span> <span class="n">obs_rain</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span>
+    <span class="p">}</span>
+
+<span class="n">stats</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"before: ERA5"</span><span class="p">:</span> <span class="n">scores</span><span class="p">(</span><span class="n">both</span><span class="p">[</span><span class="s2">"era5"</span><span class="p">]),</span>
+    <span class="s2">"after: corrected ERA5"</span><span class="p">:</span> <span class="n">scores</span><span class="p">(</span><span class="n">both</span><span class="p">[</span><span class="s2">"era5_corrected"</span><span class="p">]),</span>
+<span class="p">})</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Observed mean:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">obs_rain</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"mm/day"</span><span class="p">)</span>
+<span class="n">stats</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Observed mean: 4.1 mm/day
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[21]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>before: ERA5</th>
+<th>after: corrected ERA5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>mean (mm/day)</th>
+<td>9.79</td>
+<td>4.10</td>
+</tr>
+<tr>
+<th>bias (%)</th>
+<td>138.57</td>
+<td>-0.00</td>
+</tr>
+<tr>
+<th>MAE (mm/day)</th>
+<td>8.04</td>
+<td>4.24</td>
+</tr>
+<tr>
+<th>RMSE (mm/day)</th>
+<td>17.22</td>
+<td>10.01</td>
+</tr>
+<tr>
+<th>R²</th>
+<td>0.20</td>
+<td>0.20</td>
+</tr>
+<tr>
+<th>NSE</th>
+<td>-1.50</td>
+<td>0.16</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=29a31b7e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<ul>
+<li>After: the bias is 0, MAE and RMSE drop by about half, NSE goes from below 0 to above 0.</li>
+<li>R² does not change: one factor per month makes every day bigger or smaller, but it does not move rain to another day.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a0039d30">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9478,12 +9620,12 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2f489c1a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c6509655">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">df</span><span class="p">[</span><span class="s2">"observed_filled"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"observed"</span><span class="p">]</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"era5_corrected"</span><span class="p">])</span>
@@ -9499,7 +9641,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[21]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[22]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9632,7 +9774,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0e20b9e2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4cd4bb0b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9644,12 +9786,12 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=02f53ea7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=acaa7091">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">part</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"2011-07-01"</span><span class="p">:</span><span class="s2">"2014-06-30"</span><span class="p">]</span>
@@ -9679,7 +9821,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c935ff5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9d69a439">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9689,12 +9831,12 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c3544fdb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e575c310">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">left</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"observed_filled"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
@@ -9704,7 +9846,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a4694d14">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c39d5622">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9714,12 +9856,12 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fcb77366">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9a03765a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">check</span><span class="p">(</span><span class="n">left</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Not yet. Use the hint."</span><span class="p">)</span>
@@ -9742,7 +9884,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=660b41f9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c7ccb035">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9757,7 +9899,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9bbc2e4c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=97bd9da9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9770,12 +9912,12 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dda80471">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=96e58d7d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">df</span><span class="p">[[</span><span class="s2">"observed"</span><span class="p">,</span> <span class="s2">"era5"</span><span class="p">,</span> <span class="s2">"era5_corrected"</span><span class="p">,</span> <span class="s2">"observed_filled"</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
@@ -9794,7 +9936,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[25]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[26]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -9914,7 +10056,7 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b80c54f0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e2e51ef4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9955,6 +10097,10 @@ ERA5:     1996-01-01 00:00:00 to 2025-12-31 00:00:00
 <tr>
 <td style="text-align:left">Double mass curve</td>
 <td style="text-align:left"><code>cumsum</code>, plot one total against the other</td>
+</tr>
+<tr>
+<td style="text-align:left">Statistics before and after</td>
+<td style="text-align:left">bias, MAE, RMSE, R², NSE</td>
 </tr>
 <tr>
 <td style="text-align:left">Fill the gaps</td>
