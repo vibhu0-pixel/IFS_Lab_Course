@@ -121,8 +121,6 @@ cd chp-labs
 
 ### Step 5. Get the latest version
 
-The labs change now and then. Do this step if you got the labs before today, or when the trainer asks.
-
 1. Close the notebooks in VS Code.
 2. In PowerShell, inside `C:\chp-labs`, type:
 
@@ -130,28 +128,12 @@ The labs change now and then. Do this step if you got the labs before today, or 
 git pull
 ```
 
-| You see | It means |
-| :-- | :-- |
-| `Already up to date.` | You have the latest version. Done. |
-| a list of files, for example `12 files changed` | You have the latest version. Done. |
-| `error: Your local changes ... would be overwritten` | You changed or ran a notebook. Do the steps below. |
-| any other red error | Do the steps below. |
-
-**After a red error:**
-
-1. Want to keep your own work? Open the notebook in VS Code, click **File**, **Save As...**, and give it a new name, for example `01_Station_data_mine.ipynb`. Git never changes a file with your own name.
-2. Type these two lines. They undo your changes to the course files and take the latest version:
+3. A red error? Type these two lines. They take the latest version by force:
 
 ```
 git fetch
 git reset --hard origin/main
 ```
-
-3. Check: `git status` says `Your branch is up to date with 'origin/main'`. Your own files may show under "Untracked files": that is fine.
-
-- Your `.venv` and `hydro_lab.db` stay. Git does not touch them.
-- Type the commands. Do not use the buttons in VS Code's Source Control panel.
-- **Got the labs as a ZIP?** Download the ZIP again, extract it, and copy its files over `C:\chp-labs`. Choose **Replace the files in the destination**.
 
 ### Step 6. Make the virtual environment (in the same folder)
 
