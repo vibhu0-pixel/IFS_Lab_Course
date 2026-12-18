@@ -12,10 +12,10 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 | `01_Station_data.ipynb` | Read and plot the rain and river loggers; fix their clocks; rain per day and per hour; is the data good?; save the readings in a database |
 | `02_Weather_forecast_GFS.ipynb` | Read and plot a weather forecast (GFS); hits, misses and false alarms against the rain gauges; save it in the database |
 | `03_Maps_of_the_basin.ipynb` | The forecast's grid over the basin; colour each sub-basin by its forecast rain |
-| `HEC-HMS_demo/` | Run the river model (HEC-HMS) by code, on the forecast that is ready inside it; read the peaks; save the river flow in the database. Own PC with HEC-HMS 4.13 only |
+| `HEC-HMS_demo/` | Run the river model (HEC-HMS) by code, on the forecast that is ready inside it; read the peaks; save the river flow in the database. PC only, with HEC-HMS 4.13 |
 | `04_How_good_was_the_forecast.ipynb` | Score the rain and river forecast (NSE, KGE, PBIAS and more) from the database |
 | `05_An_API_on_the_database.ipynb` | Answer questions from the database, and make them a small web API (FastAPI) |
-| `06_Dashboard/` | Run a small web dashboard (map, river flow, rain) on that API. Own PC only |
+| `06_Dashboard/` | Run a small web dashboard (map, river flow, rain) on that API. PC only |
 
 - Labs 01 and 02 write a small database, `hydro_lab.db`, in this folder. Labs 04 and 05 read it.
 - Did not run 01 or 02 (or a fresh Colab)? Labs 04 and 05 fill the database from `data/database/` by themselves.
