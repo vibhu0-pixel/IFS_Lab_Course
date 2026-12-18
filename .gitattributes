@@ -1,3 +1,4 @@
 # data files: keep the bytes exactly as they are (no line-ending changes)
 data/era5/** binary
 *.nc binary
+*.dss binary

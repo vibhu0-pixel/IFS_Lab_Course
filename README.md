@@ -9,10 +9,10 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 | :-- | :-- |
 | `bonus_python_basic.ipynb` | Bonus: load one day of ERA5 weather over Bhutan from Google Cloud (Zarr, no account), map it, crop it to the catchment with the map file, save it as CSV and Excel; then Python from nothing: lists, loops, functions; read and plot a CSV (pandas, matplotlib), a map file (geopandas) and a NetCDF file (xarray) |
 | `Bonus_2.ipynb` | Bonus 2: observed and ERA5 daily rain at Chhukha from one Excel file; find the missing days, one factor per month (observed ÷ ERA5), corrected ERA5, fill the gaps, save all four series |
-| `01_Station_data.ipynb` | Read, fix and plot rain, river and weather-station data; heatmaps and matrix plots; save the readings in a database |
+| `01_Station_data.ipynb` | Read and plot the rain and river loggers; fix their clocks; rain per day and per hour; is the data good?; save the readings in a database |
 | `02_Weather_forecast_GFS.ipynb` | Read and plot a weather forecast (GFS); hits, misses and false alarms against the rain gauges; save it in the database |
-| `03_Maps_of_the_basin.ipynb` | Draw maps of the basin; colour each sub-basin by its forecast rain |
-| `HEC-HMS_demo/` | Run the river model (HEC-HMS) on the forecast, by code; save the river flow in the database. Own PC with HEC-HMS 4.13 only |
+| `03_Maps_of_the_basin.ipynb` | The forecast's grid over the basin; colour each sub-basin by its forecast rain |
+| `HEC-HMS_demo/` | Run the river model (HEC-HMS) by code, on the forecast that is ready inside it; read the peaks; save the river flow in the database. Own PC with HEC-HMS 4.13 only |
 | `04_How_good_was_the_forecast.ipynb` | Score the rain and river forecast (NSE, KGE, PBIAS and more) from the database |
 | `05_An_API_on_the_database.ipynb` | Answer questions from the database, and make them a small web API (FastAPI) |
 | `06_Dashboard/` | Run a small web dashboard (map, river flow, rain) on that API. Own PC only |
@@ -70,7 +70,7 @@ Do the steps in order. You do them once. It takes about 45 minutes.
 **If a check fails:**
 
 - **`python` is not found, or the Microsoft Store opens:** you missed the tick. Run the installer again, click **Modify**, then **Next**, tick **Add Python to environment variables**, and click **Install**. Then open a new PowerShell.
-- **`python --version` shows another version:** you have a second Python. Keep it. In step 5, use `py -3.12 -m venv .venv`.
+- **`python --version` shows another version:** you have a second Python. Keep it. In step 6, use `py -3.12 -m venv .venv`.
 - **`py -3.12 --version` fails:** Python 3.12 is not installed. Run the installer again.
 - **It asks for an administrator password you do not have:** make sure "Use admin privileges when installing py.exe" is unticked. If it still asks, ask your IT team, or use Colab.
 
@@ -119,7 +119,41 @@ cd chp-labs
 
 - Do not use a OneDrive folder.
 
-### Step 5. Make the virtual environment (in the same folder)
+### Step 5. Get the latest version
+
+The labs change now and then. Do this step if you got the labs before today, or when the trainer asks.
+
+1. Close the notebooks in VS Code.
+2. In PowerShell, inside `C:\chp-labs`, type:
+
+```
+git pull
+```
+
+| You see | It means |
+| :-- | :-- |
+| `Already up to date.` | You have the latest version. Done. |
+| a list of files, for example `12 files changed` | You have the latest version. Done. |
+| `error: Your local changes ... would be overwritten` | You changed or ran a notebook. Do the steps below. |
+| any other red error | Do the steps below. |
+
+**After a red error:**
+
+1. Want to keep your own work? Open the notebook in VS Code, click **File**, **Save As...**, and give it a new name, for example `01_Station_data_mine.ipynb`. Git never changes a file with your own name.
+2. Type these two lines. They undo your changes to the course files and take the latest version:
+
+```
+git fetch
+git reset --hard origin/main
+```
+
+3. Check: `git status` says `Your branch is up to date with 'origin/main'`. Your own files may show under "Untracked files": that is fine.
+
+- Your `.venv` and `hydro_lab.db` stay. Git does not touch them.
+- Type the commands. Do not use the buttons in VS Code's Source Control panel.
+- **Got the labs as a ZIP?** Download the ZIP again, extract it, and copy its files over `C:\chp-labs`. Choose **Replace the files in the destination**.
+
+### Step 6. Make the virtual environment (in the same folder)
 
 The virtual environment (`.venv`) is a private set of libraries for this folder only. In PowerShell, inside `C:\chp-labs`:
 
@@ -133,7 +167,7 @@ python -m pip install -r requirements.txt
 - **Red error "running scripts is disabled on this system":** type `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`, then the second line again.
 - **Check it:** `where.exe python` should now show `C:\chp-labs\.venv\Scripts\python.exe` on the first line.
 
-### Step 6. Open a notebook
+### Step 7. Open a notebook
 
 1. In PowerShell, inside `C:\chp-labs`, type `code .` If VS Code asks whether you trust the authors, click **Yes**.
 2. Click `bonus_python_basic.ipynb` (new to Python) or `01_Station_data.ipynb`.
@@ -142,7 +176,7 @@ python -m pip install -r requirements.txt
 
 **Next time:** open VS Code, click **File, Open Recent, chp-labs**, check that the kernel at the top right says `.venv`, and run the cells from the top.
 
-### Step 7. Install Node.js (only for Lab 06, the dashboard)
+### Step 8. Install Node.js (only for Lab 06, the dashboard)
 
 Node.js runs and builds the small web dashboard of Lab 06. Skip this step if you will not run Lab 06.
 
@@ -179,7 +213,7 @@ Node.js runs and builds the small web dashboard of Lab 06. Skip this step if you
 - **Red error "running scripts is disabled on this system" when you type `npm`:** type `npm.cmd` instead of `npm`, or type `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` first.
 - **The installer asks for an administrator password you do not have:** ask your IT team to install Node.js LTS, or skip Lab 06.
 
-### Step 8. Install HEC-HMS 4.13 (only for the HEC-HMS demo)
+### Step 9. Install HEC-HMS 4.13 (only for the HEC-HMS demo)
 
 HEC-HMS is the river model. The notebook in `HEC-HMS_demo/` runs it. Skip this step if you will not run the demo. It does not work on Colab.
 

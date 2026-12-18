@@ -7793,7 +7793,7 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><script>try { if (localStorage.getItem('ifs-menu') === 'closed') document.documentElement.classList.add('menu-closed'); } catch (e) {}function ifsToggleMenu() {  var closed = document.documentElement.classList.toggle('menu-closed');  try { localStorage.setItem('ifs-menu', closed ? 'closed' : 'open'); } catch (e) {}}</script>
+<!-- End of mermaid configuration --><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><script>try { if (localStorage.getItem('ifs-menu') === 'closed') document.documentElement.classList.add('menu-closed'); } catch (e) {}function ifsToggleMenu() {  var closed = document.documentElement.classList.toggle('menu-closed');  try { localStorage.setItem('ifs-menu', closed ? 'closed' : 'open'); } catch (e) {}}</script><script>document.addEventListener('DOMContentLoaded', function () {  document.querySelectorAll('.celltag_puzzle').forEach(function (cell) {    var d = document.createElement('details'); d.className = 'puzzle-answer';    var s = document.createElement('summary'); s.innerHTML = '<i class="fa-solid fa-puzzle-piece"></i> Show the answer';    d.appendChild(s); cell.parentNode.insertBefore(d, cell); d.appendChild(cell);  });});</script>
 <style>
   /* the same design values as the CIFS dashboard (frontend styles.css / tabs.css) */
   :root { --navy-1: #16294a; --navy-2: #1e3a5f; --bg: #f6f8fb; --surface: #ffffff; --border: #e2e8f0; --text: #0f172a;
@@ -8026,11 +8026,17 @@ a.anchor-link {
     body.jp-Notebook .jp-RenderedImage, body.jp-Notebook .jp-RenderedHTMLCommon table { break-inside: avoid; }
     .hero, .tile, body.jp-Notebook .jp-RenderedHTMLCommon h2::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
+
+  details.puzzle-answer { margin: .4rem 0 1.1rem; padding: .45rem .85rem; border: 1px dashed #5eead4; border-radius: .8rem; background: #f0fdfa; }
+  details.puzzle-answer > summary { cursor: pointer; color: var(--teal-1); font-weight: 700; font-size: .9rem; }
+  details.puzzle-answer[open] > summary { margin-bottom: .4rem; }
+  .site-side .nav-item .badge.priv { background: #fee2e2; color: #991b1b; }
+  #owner-bar button { margin-left: .5rem; }
 </style>
 </head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><header class="app-header"><div class="hdr-in"><a class="brand" href="index.html"><span class="logo-box"><i class="fa-solid fa-water"></i></span><span><div class="brand-title">IFS Lab Course</div><div class="brand-sub">Chukha Inflow Forecasting System · hands-on labs</div></span></a><div class="hdr-right"><a class="hdr-pill colab" href="https://colab.research.google.com/github/vibhu0-pixel/IFS_Lab_Course/blob/main/bonus_python_basic.ipynb"><i class="fa-solid fa-play"></i><span class="lbl">Open in Colab</span></a><a class="hdr-pill" href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i><span class="lbl">GitHub</span></a></div></div></header><div class="crumb-bar"><div class="cb-in"><button class="cb-toggle" type="button" onclick="ifsToggleMenu()" title="Show or hide the menu" aria-label="Show or hide the menu"><i class="fa-solid fa-bars"></i></button><div class="cb-where"><i class="fa-solid fa-graduation-cap"></i><a href="index.html">Course</a><i class="fa-solid fa-chevron-right"></i><b>Bonus · ERA5 + Python basics</b></div><div class="cb-nav"><details class="cb-print"><summary class="cb-btn"><i class="fa-solid fa-print"></i><span class="lbl">Print / PDF</span><i class="fa-solid fa-caret-down cb-caret"></i></summary><div class="cb-menu"><button type="button" onclick="this.closest('details').open = false; window.print();"><i class="fa-regular fa-file-lines"></i>This chapter</button><a href="print_all.html?print=1" target="_blank"><i class="fa-solid fa-book"></i>Whole module (all chapters)</a><div class="cb-hint">In the print window, choose <b>Save as PDF</b> to get a PDF.</div></div></details><a class="cb-btn" href="06_2_Build_and_run.html"><i class="fa-solid fa-arrow-left"></i><span class="lbl">Previous</span></a><a class="cb-btn on" href="Bonus_2.html"><span class="lbl">Next</span><i class="fa-solid fa-arrow-right"></i></a></div></div></div><div class="site-layout"><aside class="site-side"><div class="grp">Start</div><a class="nav-item" href="index.html"><i class="ico fa-solid fa-house"></i><span class="txt">Home</span></a><a class="nav-item" href="setup.html"><i class="ico fa-solid fa-laptop-code"></i><span class="txt">Setup</span></a><div class="grp">Labs</div><a class="nav-item" href="01_Station_data.html"><i class="ico fa-solid fa-tower-broadcast"></i><span class="txt">01 · Station data</span></a><a class="nav-item" href="02_Weather_forecast_GFS.html"><i class="ico fa-solid fa-cloud-sun-rain"></i><span class="txt">02 · Weather forecast (GFS)</span></a><a class="nav-item" href="03_Maps_of_the_basin.html"><i class="ico fa-solid fa-map-location-dot"></i><span class="txt">03 · Maps of the basin</span></a><a class="nav-item" href="HMS_1_Run_by_code.html"><i class="ico fa-solid fa-water"></i><span class="txt">HEC-HMS demo · Run by code</span></a><a class="nav-item" href="04_How_good_was_the_forecast.html"><i class="ico fa-solid fa-bullseye"></i><span class="txt">04 · How good was the forecast</span></a><a class="nav-item" href="05_An_API_on_the_database.html"><i class="ico fa-solid fa-plug"></i><span class="txt">05 · An API on the database</span></a><a class="nav-item" href="06_1_Install_and_check.html"><i class="ico fa-solid fa-box-open"></i><span class="txt">06 · 1 Install Node.js</span></a><a class="nav-item" href="06_2_Build_and_run.html"><i class="ico fa-solid fa-gauge-high"></i><span class="txt">06 · 2 Build and run the dashboard</span></a><div class="grp">Bonus</div><a class="nav-item here" href="bonus.html"><i class="ico fa-solid fa-star"></i><span class="txt">Bonus · ERA5 + Python basics</span></a><div class="outline"><a href="#0.-Get-ready">0. Get ready</a><a href="#1.-A-whole-job-first:-ERA5-from-the-cloud">1. A whole job first: ERA5 from the cloud</a><a href="#2.-Python-itself">2. Python itself</a><a href="#3.-numpy:-maths-on-many-numbers-at-once">3. numpy: maths on many numbers at once</a><a href="#4.-pandas:-read-a-CSV-file">4. pandas: read a CSV file</a><a href="#5.-pandas:-time,-sums-and-groups">5. pandas: time, sums and groups</a><a href="#6.-matplotlib:-charts">6. matplotlib: charts</a><a href="#7.-geopandas:-a-map-file">7. geopandas: a map file</a><a href="#8.-xarray:-a-NetCDF-file">8. xarray: a NetCDF file</a><a href="#What-you-did">What you did</a></div><a class="nav-item" href="Bonus_2.html"><i class="ico fa-solid fa-scale-balanced"></i><span class="txt">Bonus_2 · ERA5 bias correction</span></a><div class="side-links"><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course"><i class="fa-brands fa-github"></i>GitHub repository</a><a href="https://github.com/vibhu0-pixel/IFS_Lab_Course/archive/refs/heads/main.zip"><i class="fa-solid fa-file-zipper"></i>Download the labs (zip)</a></div></aside><div class="site-content"><div class="site-note"><i class="fa-solid fa-circle-info"></i><div>This page shows the lab <b>solved</b>: the <b>Your turn</b> cells already hold the answers. To type them yourself, click <b>Open in Colab</b> (top right), or use your own PC (see Setup).</div></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8acec8df">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e6977991">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8052,7 +8058,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=605f6e28">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cc241487">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8062,7 +8068,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cbd35dd8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8b63dcdc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8118,7 +8124,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=340df129">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=46b3bbbb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8134,7 +8140,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=32c5c4d9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b837ea98">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8147,7 +8153,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f19e334a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=92883efa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8729,10 +8735,10 @@ Data variables:
     total_precipitation  (time, latitude, longitude) float32 15kB 0.0003948 ....
     2m_temperature       (time, latitude, longitude) float32 15kB 278.7 ... 3...
 Attributes:
-    last_updated:           2026-12-15 04:39:04.716702+00:00
+    last_updated:           2026-12-18 02:58:34.252516+00:00
     valid_time_start:       1940-01-01
-    valid_time_stop:        2026-08-31
-    valid_time_stop_era5t:  2026-12-09</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.Dataset</div></div><ul class="xr-sections"><li class="xr-section-item"><input class="xr-section-summary-in" disabled="" id="section-08bfa2f5-d031-47b6-b0ad-50d729ae4dbe" type="checkbox"/><label class="xr-section-summary" for="section-08bfa2f5-d031-47b6-b0ad-50d729ae4dbe">Dimensions:</label><div class="xr-section-inline-details"><ul class="xr-dim-list"><li><span class="xr-has-index">time</span>: 24</li><li><span class="xr-has-index">latitude</span>: 9</li><li><span class="xr-has-index">longitude</span>: 17</li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-458e3c03-9195-4bae-bb31-f8965307a28d" type="checkbox"/><label class="xr-section-summary" for="section-458e3c03-9195-4bae-bb31-f8965307a28d" title="Expand/collapse section">Coordinates: <span>(3)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">time</span></div><div class="xr-var-dims">(time)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">2026-07-18 ... 2026-07-18T23:00:00</div><input class="xr-var-attrs-in" disabled="" id="attrs-5a50aea7-c0a7-445f-9d04-1c41dbbd1cde" type="checkbox"/><label for="attrs-5a50aea7-c0a7-445f-9d04-1c41dbbd1cde" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-adba2be5-24bc-497d-ab24-ec1ab14330b1" type="checkbox"/><label for="data-adba2be5-24bc-497d-ab24-ec1ab14330b1" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['2026-07-18T00:00:00.000000000', '2026-07-18T01:00:00.000000000',
+    valid_time_stop:        2026-09-30
+    valid_time_stop_era5t:  2026-12-12</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.Dataset</div></div><ul class="xr-sections"><li class="xr-section-item"><input class="xr-section-summary-in" disabled="" id="section-ef30e095-f68d-4c6a-99ef-102605572710" type="checkbox"/><label class="xr-section-summary" for="section-ef30e095-f68d-4c6a-99ef-102605572710">Dimensions:</label><div class="xr-section-inline-details"><ul class="xr-dim-list"><li><span class="xr-has-index">time</span>: 24</li><li><span class="xr-has-index">latitude</span>: 9</li><li><span class="xr-has-index">longitude</span>: 17</li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-f2008e10-4182-4e3c-a392-9b6282c7ea41" type="checkbox"/><label class="xr-section-summary" for="section-f2008e10-4182-4e3c-a392-9b6282c7ea41" title="Expand/collapse section">Coordinates: <span>(3)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">time</span></div><div class="xr-var-dims">(time)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">2026-07-18 ... 2026-07-18T23:00:00</div><input class="xr-var-attrs-in" disabled="" id="attrs-6d99431d-2b67-4f16-8d27-9f60361eaeb9" type="checkbox"/><label for="attrs-6d99431d-2b67-4f16-8d27-9f60361eaeb9" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-f6374891-1827-4b14-a80d-f4e9336675d9" type="checkbox"/><label for="data-f6374891-1827-4b14-a80d-f4e9336675d9" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['2026-07-18T00:00:00.000000000', '2026-07-18T01:00:00.000000000',
        '2026-07-18T02:00:00.000000000', '2026-07-18T03:00:00.000000000',
        '2026-07-18T04:00:00.000000000', '2026-07-18T05:00:00.000000000',
        '2026-07-18T06:00:00.000000000', '2026-07-18T07:00:00.000000000',
@@ -8744,9 +8750,9 @@ Attributes:
        '2026-07-18T18:00:00.000000000', '2026-07-18T19:00:00.000000000',
        '2026-07-18T20:00:00.000000000', '2026-07-18T21:00:00.000000000',
        '2026-07-18T22:00:00.000000000', '2026-07-18T23:00:00.000000000'],
-      dtype='datetime64[ns]')</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">latitude</span></div><div class="xr-var-dims">(latitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">28.5 28.25 28.0 ... 27.0 26.75 26.5</div><input class="xr-var-attrs-in" id="attrs-0392f7ee-7371-48e5-adeb-c9d4b65a42f6" type="checkbox"/><label for="attrs-0392f7ee-7371-48e5-adeb-c9d4b65a42f6" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-16ca0470-225f-4626-aa44-080a33053c98" type="checkbox"/><label for="data-16ca0470-225f-4626-aa44-080a33053c98" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>latitude</dd><dt><span>units :</span></dt><dd>degrees_north</dd></dl></div><div class="xr-var-data"><pre>array([28.5 , 28.25, 28.  , 27.75, 27.5 , 27.25, 27.  , 26.75, 26.5 ],
-      dtype=float32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">longitude</span></div><div class="xr-var-dims">(longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">88.5 88.75 89.0 ... 92.0 92.25 92.5</div><input class="xr-var-attrs-in" id="attrs-57dda7e9-b78f-4aa5-af46-2eba963fb008" type="checkbox"/><label for="attrs-57dda7e9-b78f-4aa5-af46-2eba963fb008" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-1de5f59c-950a-40cb-9248-a07a08d6cbbc" type="checkbox"/><label for="data-1de5f59c-950a-40cb-9248-a07a08d6cbbc" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>longitude</dd><dt><span>units :</span></dt><dd>degrees_east</dd></dl></div><div class="xr-var-data"><pre>array([88.5 , 88.75, 89.  , 89.25, 89.5 , 89.75, 90.  , 90.25, 90.5 , 90.75,
-       91.  , 91.25, 91.5 , 91.75, 92.  , 92.25, 92.5 ], dtype=float32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-2574c1b6-3f9c-4096-a87e-06853fa229ed" type="checkbox"/><label class="xr-section-summary" for="section-2574c1b6-3f9c-4096-a87e-06853fa229ed" title="Expand/collapse section">Data variables: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span>total_precipitation</span></div><div class="xr-var-dims">(time, latitude, longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">0.0003948 0.0003252 ... 0.001385</div><input class="xr-var-attrs-in" id="attrs-01cdac66-336d-4800-be97-de1f622b32ad" type="checkbox"/><label for="attrs-01cdac66-336d-4800-be97-de1f622b32ad" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-cf505359-5086-4c9c-9c9a-c31469f967b5" type="checkbox"/><label for="data-cf505359-5086-4c9c-9c9a-c31469f967b5" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>Total precipitation</dd><dt><span>short_name :</span></dt><dd>tp</dd><dt><span>units :</span></dt><dd>m</dd></dl></div><div class="xr-var-data"><pre>array([[[3.94821167e-04, 3.25202942e-04, 2.67982483e-04, ...,
+      dtype='datetime64[ns]')</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">latitude</span></div><div class="xr-var-dims">(latitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">28.5 28.25 28.0 ... 27.0 26.75 26.5</div><input class="xr-var-attrs-in" id="attrs-ae362211-2748-4639-99c8-e0c9b6362343" type="checkbox"/><label for="attrs-ae362211-2748-4639-99c8-e0c9b6362343" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-1b07f582-245c-4fb3-beec-c19306a5e7bd" type="checkbox"/><label for="data-1b07f582-245c-4fb3-beec-c19306a5e7bd" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>latitude</dd><dt><span>units :</span></dt><dd>degrees_north</dd></dl></div><div class="xr-var-data"><pre>array([28.5 , 28.25, 28.  , 27.75, 27.5 , 27.25, 27.  , 26.75, 26.5 ],
+      dtype=float32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">longitude</span></div><div class="xr-var-dims">(longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">88.5 88.75 89.0 ... 92.0 92.25 92.5</div><input class="xr-var-attrs-in" id="attrs-01936a72-600a-4975-98f0-6969b27e46da" type="checkbox"/><label for="attrs-01936a72-600a-4975-98f0-6969b27e46da" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-f0f2392c-cf02-4609-ac5b-a75835a0af14" type="checkbox"/><label for="data-f0f2392c-cf02-4609-ac5b-a75835a0af14" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>longitude</dd><dt><span>units :</span></dt><dd>degrees_east</dd></dl></div><div class="xr-var-data"><pre>array([88.5 , 88.75, 89.  , 89.25, 89.5 , 89.75, 90.  , 90.25, 90.5 , 90.75,
+       91.  , 91.25, 91.5 , 91.75, 92.  , 92.25, 92.5 ], dtype=float32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-c2e1b9f2-21f7-4a95-98c3-790e0f090482" type="checkbox"/><label class="xr-section-summary" for="section-c2e1b9f2-21f7-4a95-98c3-790e0f090482" title="Expand/collapse section">Data variables: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span>total_precipitation</span></div><div class="xr-var-dims">(time, latitude, longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">0.0003948 0.0003252 ... 0.001385</div><input class="xr-var-attrs-in" id="attrs-4290ae90-519c-4380-b1a1-d5b7c2335ea2" type="checkbox"/><label for="attrs-4290ae90-519c-4380-b1a1-d5b7c2335ea2" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-edf42ee4-cd8e-44c5-bde4-8c1294e8def2" type="checkbox"/><label for="data-edf42ee4-cd8e-44c5-bde4-8c1294e8def2" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>Total precipitation</dd><dt><span>short_name :</span></dt><dd>tp</dd><dt><span>units :</span></dt><dd>m</dd></dl></div><div class="xr-var-data"><pre>array([[[3.94821167e-04, 3.25202942e-04, 2.67982483e-04, ...,
          1.78337097e-04, 1.45912170e-04, 2.35557556e-04],
         [8.00132751e-04, 7.87734985e-04, 6.76155090e-04, ...,
          9.53674316e-05, 4.19616699e-05, 8.48770142e-05],
@@ -8786,7 +8792,7 @@ Attributes:
          2.51960754e-03, 2.12955475e-03, 1.69849396e-03],
         [5.90229034e-03, 4.81128693e-03, 3.39126587e-03, ...,
          1.88064575e-03, 1.62315369e-03, 1.38473511e-03]]],
-      shape=(24, 9, 17), dtype=float32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>2m_temperature</span></div><div class="xr-var-dims">(time, latitude, longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">278.7 277.3 277.2 ... 300.3 300.2</div><input class="xr-var-attrs-in" id="attrs-fa0431d3-f79d-4162-9fff-7a507bc95b39" type="checkbox"/><label for="attrs-fa0431d3-f79d-4162-9fff-7a507bc95b39" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-f18f0d8a-24d8-482a-8966-1f7ea341d43d" type="checkbox"/><label for="data-f18f0d8a-24d8-482a-8966-1f7ea341d43d" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>2 metre temperature</dd><dt><span>short_name :</span></dt><dd>t2m</dd><dt><span>units :</span></dt><dd>K</dd></dl></div><div class="xr-var-data"><pre>array([[[278.6737 , 277.30652, 277.22644, ..., 278.3495 , 279.87488,
+      shape=(24, 9, 17), dtype=float32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>2m_temperature</span></div><div class="xr-var-dims">(time, latitude, longitude)</div><div class="xr-var-dtype">float32</div><div class="xr-var-preview xr-preview">278.7 277.3 277.2 ... 300.3 300.2</div><input class="xr-var-attrs-in" id="attrs-f25df8cd-3e76-44e7-b821-5c3363b8832f" type="checkbox"/><label for="attrs-f25df8cd-3e76-44e7-b821-5c3363b8832f" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-262a8f1e-b7dc-41f4-b40c-29adeeb48623" type="checkbox"/><label for="data-262a8f1e-b7dc-41f4-b40c-29adeeb48623" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>2 metre temperature</dd><dt><span>short_name :</span></dt><dd>t2m</dd><dt><span>units :</span></dt><dd>K</dd></dl></div><div class="xr-var-data"><pre>array([[[278.6737 , 277.30652, 277.22644, ..., 278.3495 , 279.87488,
          280.77722],
         [279.86707, 276.40417, 276.537  , ..., 279.20496, 280.16003,
          280.13074],
@@ -8826,12 +8832,12 @@ Attributes:
         [299.15567, 299.21817, 298.8588 , ..., 298.81387, 298.9174 ,
          299.37637],
         [299.55997, 299.54434, 299.57364, ..., 300.30997, 300.2924 ,
-         300.1967 ]]], shape=(24, 9, 17), dtype=float32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-2ad0677f-ca22-4ba7-b5d0-8a64511cf53b" type="checkbox"/><label class="xr-section-summary" for="section-2ad0677f-ca22-4ba7-b5d0-8a64511cf53b" title="Expand/collapse section">Attributes: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>last_updated :</span></dt><dd>2026-12-15 04:39:04.716702+00:00</dd><dt><span>valid_time_start :</span></dt><dd>1940-01-01</dd><dt><span>valid_time_stop :</span></dt><dd>2026-08-31</dd><dt><span>valid_time_stop_era5t :</span></dt><dd>2026-12-09</dd></dl></div></li></ul></div></div>
+         300.1967 ]]], shape=(24, 9, 17), dtype=float32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-d7a45580-1629-432a-a390-04b9163fbd75" type="checkbox"/><label class="xr-section-summary" for="section-d7a45580-1629-432a-a390-04b9163fbd75" title="Expand/collapse section">Attributes: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>last_updated :</span></dt><dd>2026-12-18 02:58:34.252516+00:00</dd><dt><span>valid_time_start :</span></dt><dd>1940-01-01</dd><dt><span>valid_time_stop :</span></dt><dd>2026-09-30</dd><dt><span>valid_time_stop_era5t :</span></dt><dd>2026-12-12</dd></dl></div></li></ul></div></div>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3f35aaba">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=35fea792">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8861,7 +8867,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3344a8e2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d7789645">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8874,7 +8880,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=403618cf">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4085ba44">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8968,7 +8974,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50f472cf">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45c67738">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8980,7 +8986,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9b9460cd">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fb8a2814">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9009,7 +9015,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6c77784a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b0a6752c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9022,7 +9028,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=57ba1a22">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=65efea3a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9055,7 +9061,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f2ee9a4e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9bbb8aeb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9067,7 +9073,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=89b0f46c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=01b63320">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9097,7 +9103,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b1465261">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f0f00d15">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9128,7 +9134,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7b016f99">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=09d811e4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9141,7 +9147,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bc1fb703">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=204e99dc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9271,7 +9277,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=548c4c80">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=eab1d26a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9281,7 +9287,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=bfa042eb">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5c4ace3a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9296,7 +9302,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=be13666d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fbb1e662">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9306,7 +9312,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=516f2700">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3017bfce">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9334,7 +9340,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=204336ed">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ff45a7a6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9349,7 +9355,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=272d674b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b750428c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9362,7 +9368,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7f92df68">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cbea7519">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9397,7 +9403,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=700a84c1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=20df7ff4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9410,7 +9416,7 @@ Fields: ['total_precipitation', '2m_temperature']
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2a838ad2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ae9e3758">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9443,7 +9449,7 @@ Rounded: 3.33
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=04c43a8e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=17fd6ea7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9456,7 +9462,7 @@ Rounded: 3.33
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ff14cfe4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3fcd2acc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9499,7 +9505,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a01762d7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e31a6722">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9511,7 +9517,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6c26b8bc">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f8b182c0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9544,7 +9550,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=318c48c1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4aa57c61">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9557,7 +9563,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=75415cb6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f0ecd560">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9597,7 +9603,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5384357c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=618d8dd8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9609,7 +9615,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=94fdd9d0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=734e4982">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9642,7 +9648,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=831f68a5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a26425a7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9652,7 +9658,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=9c9ea493">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=67901e17">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9667,7 +9673,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=89d6da84">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c6750e86">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9677,7 +9683,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e3e4500e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f4f2cf49">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9705,7 +9711,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=16f05edf">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d4ea74b7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9720,7 +9726,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e140c77b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e8351ac6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9732,7 +9738,7 @@ Sum: 7.3  Largest: 3.4
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ed4e2d1f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=20bd4cbd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9768,7 +9774,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8a49a57a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3216dc61">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9778,7 +9784,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=41aa9d50">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=fae3a2d4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9793,7 +9799,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a5f366e8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aa4f0530">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9803,7 +9809,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8e4f4de0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=df5186c3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9831,7 +9837,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=feab7921">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aaab8e62">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9846,7 +9852,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d8dfcd41">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=600a51c8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9860,7 +9866,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1c7b1d7a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f9a46eae">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9956,7 +9962,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ec218232">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=071699e4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9970,7 +9976,7 @@ Shape: (7,)
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5e9ecb77">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=25cf7880">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10011,7 +10017,7 @@ dtype: object</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ae176f68">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=985b69af">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10049,7 +10055,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d30696c0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7411c210">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10168,7 +10174,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=23061263">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a0978e4d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10181,7 +10187,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=05e98b16">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3bbb85aa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10255,7 +10261,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=937f25b7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e4e5c544">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10343,7 +10349,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ee07daf5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=652d40e8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10356,7 +10362,7 @@ memory usage: 15.1 KB
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e76f3ee4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ede5292a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10388,7 +10394,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=18d7ad93">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=470b598a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10398,7 +10404,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=05a0928e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cf0658f2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10413,7 +10419,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab4db3b0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=815a4282">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10423,7 +10429,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=14754962">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8e6be164">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10451,7 +10457,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=11dd418c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2493b5c5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10466,7 +10472,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9602efd7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8cb82630">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10479,7 +10485,7 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=39129e17">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5ded904c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10513,7 +10519,7 @@ Freq: D, Name: rain_mm, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c14c770f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8d9e5e3b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10609,7 +10615,7 @@ Freq: D, Name: rain_mm, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f0a3acf5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0837cac2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10622,7 +10628,7 @@ Freq: D, Name: rain_mm, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=624efe6e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4d0871b7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10656,7 +10662,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4b896695">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5e3e6bb3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10668,7 +10674,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=860f7d49">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1ba4ae89">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10744,7 +10750,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8b14047f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=080816d7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10754,7 +10760,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=f11aaa7f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=340f5060">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10769,7 +10775,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=88b22b54">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5471e660">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10779,7 +10785,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=367edd4f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a8368dd8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10807,7 +10813,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=78c5ecf2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ecb54817">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10822,7 +10828,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3972f21e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45242d77">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10835,7 +10841,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e3931524">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=105a40fb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10865,7 +10871,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=be3b1a2a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5f9b77af">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10896,7 +10902,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=be90dcdb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9249652">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10909,7 +10915,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=67140f70">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c339094d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10950,7 +10956,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dea57842">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=679c7db5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10962,7 +10968,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bfb61553">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=170ccc44">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -10990,7 +10996,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b4cbd955">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=df151fae">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11000,7 +11006,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=79a26e4a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=ca5ef122">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11015,7 +11021,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5b936d33">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1efca7b0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11025,7 +11031,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c535ac05">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=962e8244">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11053,7 +11059,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3a458b5b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2addc712">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11068,7 +11074,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2baad130">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=399e5b89">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11081,7 +11087,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2a281f7b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a8a54fb9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11160,7 +11166,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6a52a71e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0f847676">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11189,7 +11195,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=10a3553c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=746fce52">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11201,7 +11207,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=515fb767">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f6d50086">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11232,7 +11238,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c4552167">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2eed223e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11242,7 +11248,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=259941dd">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=6fa15c4f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11257,7 +11263,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1bdcdf9f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=16f6bc48">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11267,7 +11273,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d0709bc1">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f4b7e321">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11295,7 +11301,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9087845c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=27ed02b8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11310,7 +11316,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5c2a99d2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2c3d0b6e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11329,7 +11335,7 @@ Name: air_temp_C, dtype: float64</pre>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bbee5568">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=798c8847">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -11905,17 +11911,17 @@ Data variables:
     temp_C     (run, subbasin, hour) float64 53kB ...
 Attributes:
     title:    GFS forecast for the Wang Chhu basin, 28 Oct 2026, four runs
-    source:   NOAA GFS 0.25 deg, averaged over each sub-basin</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.Dataset</div></div><ul class="xr-sections"><li class="xr-section-item"><input class="xr-section-summary-in" disabled="" id="section-04a49ce5-2991-4656-8e8f-2aa1c9ca3559" type="checkbox"/><label class="xr-section-summary" for="section-04a49ce5-2991-4656-8e8f-2aa1c9ca3559">Dimensions:</label><div class="xr-section-inline-details"><ul class="xr-dim-list"><li><span class="xr-has-index">run</span>: 4</li><li><span class="xr-has-index">subbasin</span>: 23</li><li><span class="xr-has-index">hour</span>: 72</li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-214ea381-f74c-47b1-a0fe-9bc037fe487e" type="checkbox"/><label class="xr-section-summary" for="section-214ea381-f74c-47b1-a0fe-9bc037fe487e" title="Expand/collapse section">Coordinates: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">run</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">object</div><div class="xr-var-preview xr-preview">'00 UTC' '06 UTC' '12 UTC' '18 UTC'</div><input class="xr-var-attrs-in" disabled="" id="attrs-633a84e5-31e6-4320-9048-0273c0e7cdf8" type="checkbox"/><label for="attrs-633a84e5-31e6-4320-9048-0273c0e7cdf8" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-4163bc8b-d4aa-486e-aff3-8802680a6297" type="checkbox"/><label for="data-4163bc8b-d4aa-486e-aff3-8802680a6297" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['00 UTC', '06 UTC', '12 UTC', '18 UTC'], dtype=object)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>run_start</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-5729a789-caa5-471d-a55c-a023cf2af20f" type="checkbox"/><label for="attrs-5729a789-caa5-471d-a55c-a023cf2af20f" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-2ae9e00d-95ed-43f4-851e-f62f35ac7e7c" type="checkbox"/><label for="data-2ae9e00d-95ed-43f4-851e-f62f35ac7e7c" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>first hour of the run, UTC</dd></dl></div><div class="xr-var-data"><pre>[4 values with dtype=datetime64[ns]]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">subbasin</span></div><div class="xr-var-dims">(subbasin)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">1 2 3 4 5 6 7 ... 18 19 20 21 22 23</div><input class="xr-var-attrs-in" id="attrs-583f57d9-b459-4676-a8df-566730adb491" type="checkbox"/><label for="attrs-583f57d9-b459-4676-a8df-566730adb491" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-af4ca8ee-8086-4a4b-88de-230be8aac80f" type="checkbox"/><label for="data-af4ca8ee-8086-4a4b-88de-230be8aac80f" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>sub-basin number (SB1 to SB23)</dd></dl></div><div class="xr-var-data"><pre>array([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-       19, 20, 21, 22, 23], dtype=int32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">hour</span></div><div class="xr-var-dims">(hour)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">0 1 2 3 4 5 6 ... 66 67 68 69 70 71</div><input class="xr-var-attrs-in" id="attrs-0fc78df3-4cf7-4540-a2a3-561ababc3cb9" type="checkbox"/><label for="attrs-0fc78df3-4cf7-4540-a2a3-561ababc3cb9" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-aaa13c90-c164-4db7-9e51-109bfd5b3c79" type="checkbox"/><label for="data-aaa13c90-c164-4db7-9e51-109bfd5b3c79" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>hours after the run starts</dd></dl></div><div class="xr-var-data"><pre>array([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
+    source:   NOAA GFS 0.25 deg, averaged over each sub-basin</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.Dataset</div></div><ul class="xr-sections"><li class="xr-section-item"><input class="xr-section-summary-in" disabled="" id="section-512088c7-e80c-4ee3-8b84-d06dfcba98b6" type="checkbox"/><label class="xr-section-summary" for="section-512088c7-e80c-4ee3-8b84-d06dfcba98b6">Dimensions:</label><div class="xr-section-inline-details"><ul class="xr-dim-list"><li><span class="xr-has-index">run</span>: 4</li><li><span class="xr-has-index">subbasin</span>: 23</li><li><span class="xr-has-index">hour</span>: 72</li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-346add7a-c573-4d5a-8e14-cfaa0f42effc" type="checkbox"/><label class="xr-section-summary" for="section-346add7a-c573-4d5a-8e14-cfaa0f42effc" title="Expand/collapse section">Coordinates: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">run</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">object</div><div class="xr-var-preview xr-preview">'00 UTC' '06 UTC' '12 UTC' '18 UTC'</div><input class="xr-var-attrs-in" disabled="" id="attrs-b565faf2-c4e3-41c4-9ed0-4d10fb3d1ea9" type="checkbox"/><label for="attrs-b565faf2-c4e3-41c4-9ed0-4d10fb3d1ea9" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-74aa7521-d0b0-4f42-a668-ca269651d1b0" type="checkbox"/><label for="data-74aa7521-d0b0-4f42-a668-ca269651d1b0" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['00 UTC', '06 UTC', '12 UTC', '18 UTC'], dtype=object)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>run_start</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-f12c1379-56f0-4b36-8e55-12d053f6be05" type="checkbox"/><label for="attrs-f12c1379-56f0-4b36-8e55-12d053f6be05" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-44d219d6-c035-45c4-9f95-9f2b06778eb4" type="checkbox"/><label for="data-44d219d6-c035-45c4-9f95-9f2b06778eb4" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>first hour of the run, UTC</dd></dl></div><div class="xr-var-data"><pre>[4 values with dtype=datetime64[ns]]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">subbasin</span></div><div class="xr-var-dims">(subbasin)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">1 2 3 4 5 6 7 ... 18 19 20 21 22 23</div><input class="xr-var-attrs-in" id="attrs-8372a0e0-aebe-43ec-b8dd-c4e422dda9b6" type="checkbox"/><label for="attrs-8372a0e0-aebe-43ec-b8dd-c4e422dda9b6" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-a130ad83-b117-4c00-bdf1-7237a47e6707" type="checkbox"/><label for="data-a130ad83-b117-4c00-bdf1-7237a47e6707" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>sub-basin number (SB1 to SB23)</dd></dl></div><div class="xr-var-data"><pre>array([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+       19, 20, 21, 22, 23], dtype=int32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">hour</span></div><div class="xr-var-dims">(hour)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">0 1 2 3 4 5 6 ... 66 67 68 69 70 71</div><input class="xr-var-attrs-in" id="attrs-e4acfd7b-f820-4afe-88e4-7c0d2a6cc41c" type="checkbox"/><label for="attrs-e4acfd7b-f820-4afe-88e4-7c0d2a6cc41c" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-3dd1ca34-7037-4a11-b077-a76e395a51e8" type="checkbox"/><label for="data-3dd1ca34-7037-4a11-b077-a76e395a51e8" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>hours after the run starts</dd></dl></div><div class="xr-var-data"><pre>array([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
        18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
        36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
        54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71],
-      dtype=int32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-52603377-a377-46b0-a0f1-6b350d9f58bd" type="checkbox"/><label class="xr-section-summary" for="section-52603377-a377-46b0-a0f1-6b350d9f58bd" title="Expand/collapse section">Data variables: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span>rain_mm</span></div><div class="xr-var-dims">(run, subbasin, hour)</div><div class="xr-var-dtype">float64</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-75304839-b9ae-44e4-a17e-bc37627643f1" type="checkbox"/><label for="attrs-75304839-b9ae-44e4-a17e-bc37627643f1" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-e4555ff6-3f49-43af-bc4c-1d85dd875b98" type="checkbox"/><label for="data-e4555ff6-3f49-43af-bc4c-1d85dd875b98" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>rain in the hour</dd><dt><span>units :</span></dt><dd>mm</dd></dl></div><div class="xr-var-data"><pre>[6624 values with dtype=float64]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>temp_C</span></div><div class="xr-var-dims">(run, subbasin, hour)</div><div class="xr-var-dtype">float64</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-a0eed441-0db5-4062-9b7a-05b3dd765ff5" type="checkbox"/><label for="attrs-a0eed441-0db5-4062-9b7a-05b3dd765ff5" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-11d28bbb-1c4c-40a2-8851-980e9293f437" type="checkbox"/><label for="data-11d28bbb-1c4c-40a2-8851-980e9293f437" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>air temperature</dd><dt><span>units :</span></dt><dd>degC</dd></dl></div><div class="xr-var-data"><pre>[6624 values with dtype=float64]</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-7c44ec65-bbbe-4545-ae05-75376b99736e" type="checkbox"/><label class="xr-section-summary" for="section-7c44ec65-bbbe-4545-ae05-75376b99736e" title="Expand/collapse section">Attributes: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>title :</span></dt><dd>GFS forecast for the Wang Chhu basin, 28 Oct 2026, four runs</dd><dt><span>source :</span></dt><dd>NOAA GFS 0.25 deg, averaged over each sub-basin</dd></dl></div></li></ul></div></div>
+      dtype=int32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-bb382246-764a-4823-9e01-e9f62a31c25f" type="checkbox"/><label class="xr-section-summary" for="section-bb382246-764a-4823-9e01-e9f62a31c25f" title="Expand/collapse section">Data variables: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span>rain_mm</span></div><div class="xr-var-dims">(run, subbasin, hour)</div><div class="xr-var-dtype">float64</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-8b6032fc-a0a6-427f-a0ff-ec22f528b9e8" type="checkbox"/><label for="attrs-8b6032fc-a0a6-427f-a0ff-ec22f528b9e8" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-465e2cd3-3f03-4591-b4b7-8a32e760563e" type="checkbox"/><label for="data-465e2cd3-3f03-4591-b4b7-8a32e760563e" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>rain in the hour</dd><dt><span>units :</span></dt><dd>mm</dd></dl></div><div class="xr-var-data"><pre>[6624 values with dtype=float64]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>temp_C</span></div><div class="xr-var-dims">(run, subbasin, hour)</div><div class="xr-var-dtype">float64</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-fbbb2138-bcfa-4ce9-ae4c-70fdccf41840" type="checkbox"/><label for="attrs-fbbb2138-bcfa-4ce9-ae4c-70fdccf41840" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-5f9ab797-67f2-4bee-8b38-ee890ae5ea1f" type="checkbox"/><label for="data-5f9ab797-67f2-4bee-8b38-ee890ae5ea1f" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>air temperature</dd><dt><span>units :</span></dt><dd>degC</dd></dl></div><div class="xr-var-data"><pre>[6624 values with dtype=float64]</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-9b70b4c5-8905-4036-8aad-e6b5787eeda6" type="checkbox"/><label class="xr-section-summary" for="section-9b70b4c5-8905-4036-8aad-e6b5787eeda6" title="Expand/collapse section">Attributes: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>title :</span></dt><dd>GFS forecast for the Wang Chhu basin, 28 Oct 2026, four runs</dd><dt><span>source :</span></dt><dd>NOAA GFS 0.25 deg, averaged over each sub-basin</dd></dl></div></li></ul></div></div>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a476d0a2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f3e18767">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12499,18 +12505,18 @@ Coordinates:
   * hour       (hour) int32 288B 0 1 2 3 4 5 6 7 8 ... 64 65 66 67 68 69 70 71
 Attributes:
     long_name:  rain in the hour
-    units:      mm</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.DataArray</div><div class="xr-obj-name">'rain_mm'</div><ul class="xr-dim-list"><li><span class="xr-has-index">run</span>: 4</li><li><span class="xr-has-index">subbasin</span>: 23</li><li><span class="xr-has-index">hour</span>: 72</li></ul></div><ul class="xr-sections"><li class="xr-section-item"><div class="xr-array-wrap"><input checked="" class="xr-array-in" id="section-6a7ba3dd-6c47-4e29-9e9a-37e1361d623d" type="checkbox"/><label for="section-6a7ba3dd-6c47-4e29-9e9a-37e1361d623d" title="Show/hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-array-preview xr-preview"><span>...</span></div><div class="xr-array-data"><pre>[6624 values with dtype=float64]</pre></div></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-d6777fda-30ba-4aba-885f-b50cbd452eb7" type="checkbox"/><label class="xr-section-summary" for="section-d6777fda-30ba-4aba-885f-b50cbd452eb7" title="Expand/collapse section">Coordinates: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">run</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">object</div><div class="xr-var-preview xr-preview">'00 UTC' '06 UTC' '12 UTC' '18 UTC'</div><input class="xr-var-attrs-in" disabled="" id="attrs-2de615f1-03cc-40ed-a2c1-7662ade8b0f1" type="checkbox"/><label for="attrs-2de615f1-03cc-40ed-a2c1-7662ade8b0f1" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-bd1835ad-3a74-4e53-a1e0-ff02bbda78ea" type="checkbox"/><label for="data-bd1835ad-3a74-4e53-a1e0-ff02bbda78ea" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['00 UTC', '06 UTC', '12 UTC', '18 UTC'], dtype=object)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>run_start</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-ea352601-8d81-4f80-b317-2980e0265725" type="checkbox"/><label for="attrs-ea352601-8d81-4f80-b317-2980e0265725" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-5182b125-1c60-45ea-a770-a09f03bbf4e8" type="checkbox"/><label for="data-5182b125-1c60-45ea-a770-a09f03bbf4e8" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>first hour of the run, UTC</dd></dl></div><div class="xr-var-data"><pre>[4 values with dtype=datetime64[ns]]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">subbasin</span></div><div class="xr-var-dims">(subbasin)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">1 2 3 4 5 6 7 ... 18 19 20 21 22 23</div><input class="xr-var-attrs-in" id="attrs-280696f0-ddc0-41e2-85a1-6ca8808deab7" type="checkbox"/><label for="attrs-280696f0-ddc0-41e2-85a1-6ca8808deab7" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-a95a4c1f-bf6a-48f6-af90-e306ca9db4e8" type="checkbox"/><label for="data-a95a4c1f-bf6a-48f6-af90-e306ca9db4e8" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>sub-basin number (SB1 to SB23)</dd></dl></div><div class="xr-var-data"><pre>array([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
-       19, 20, 21, 22, 23], dtype=int32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">hour</span></div><div class="xr-var-dims">(hour)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">0 1 2 3 4 5 6 ... 66 67 68 69 70 71</div><input class="xr-var-attrs-in" id="attrs-484c1ddb-4f30-4ce6-9c94-3d1edc576aaf" type="checkbox"/><label for="attrs-484c1ddb-4f30-4ce6-9c94-3d1edc576aaf" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-350c698c-baf6-490f-876a-d98bfb8d2071" type="checkbox"/><label for="data-350c698c-baf6-490f-876a-d98bfb8d2071" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>hours after the run starts</dd></dl></div><div class="xr-var-data"><pre>array([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
+    units:      mm</pre><div class="xr-wrap" style="display:none"><div class="xr-header"><div class="xr-obj-type">xarray.DataArray</div><div class="xr-obj-name">'rain_mm'</div><ul class="xr-dim-list"><li><span class="xr-has-index">run</span>: 4</li><li><span class="xr-has-index">subbasin</span>: 23</li><li><span class="xr-has-index">hour</span>: 72</li></ul></div><ul class="xr-sections"><li class="xr-section-item"><div class="xr-array-wrap"><input checked="" class="xr-array-in" id="section-d0997e57-58a4-4af5-b0a6-b87d2ae0e372" type="checkbox"/><label for="section-d0997e57-58a4-4af5-b0a6-b87d2ae0e372" title="Show/hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-array-preview xr-preview"><span>...</span></div><div class="xr-array-data"><pre>[6624 values with dtype=float64]</pre></div></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-e895ce7f-6c00-4f80-92c2-f3c7ea687d46" type="checkbox"/><label class="xr-section-summary" for="section-e895ce7f-6c00-4f80-92c2-f3c7ea687d46" title="Expand/collapse section">Coordinates: <span>(4)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><ul class="xr-var-list"><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">run</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">object</div><div class="xr-var-preview xr-preview">'00 UTC' '06 UTC' '12 UTC' '18 UTC'</div><input class="xr-var-attrs-in" disabled="" id="attrs-b80d2107-df9e-43a7-9d93-29384394f439" type="checkbox"/><label for="attrs-b80d2107-df9e-43a7-9d93-29384394f439" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-19ca467e-a7e9-4540-b8cd-f8c859e1e6f9" type="checkbox"/><label for="data-19ca467e-a7e9-4540-b8cd-f8c859e1e6f9" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"></dl></div><div class="xr-var-data"><pre>array(['00 UTC', '06 UTC', '12 UTC', '18 UTC'], dtype=object)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span>run_start</span></div><div class="xr-var-dims">(run)</div><div class="xr-var-dtype">datetime64[ns]</div><div class="xr-var-preview xr-preview">...</div><input class="xr-var-attrs-in" id="attrs-e69a4ea0-b8e1-49b9-824b-a6c02e9bb235" type="checkbox"/><label for="attrs-e69a4ea0-b8e1-49b9-824b-a6c02e9bb235" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-a6746bc3-0247-4ed9-b355-cd78964a84c5" type="checkbox"/><label for="data-a6746bc3-0247-4ed9-b355-cd78964a84c5" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>first hour of the run, UTC</dd></dl></div><div class="xr-var-data"><pre>[4 values with dtype=datetime64[ns]]</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">subbasin</span></div><div class="xr-var-dims">(subbasin)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">1 2 3 4 5 6 7 ... 18 19 20 21 22 23</div><input class="xr-var-attrs-in" id="attrs-c41e72f0-c32d-4c32-b62b-0d2495fa068e" type="checkbox"/><label for="attrs-c41e72f0-c32d-4c32-b62b-0d2495fa068e" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-8d81997c-c019-43c3-832b-4d8a40ccb0f7" type="checkbox"/><label for="data-8d81997c-c019-43c3-832b-4d8a40ccb0f7" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>sub-basin number (SB1 to SB23)</dd></dl></div><div class="xr-var-data"><pre>array([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+       19, 20, 21, 22, 23], dtype=int32)</pre></div></li><li class="xr-var-item"><div class="xr-var-name"><span class="xr-has-index">hour</span></div><div class="xr-var-dims">(hour)</div><div class="xr-var-dtype">int32</div><div class="xr-var-preview xr-preview">0 1 2 3 4 5 6 ... 66 67 68 69 70 71</div><input class="xr-var-attrs-in" id="attrs-23cd61b7-74e7-486a-83c4-dc0374b1ae5d" type="checkbox"/><label for="attrs-23cd61b7-74e7-486a-83c4-dc0374b1ae5d" title="Show/Hide attributes"><svg class="icon xr-icon-file-text2"><use xlink:href="#icon-file-text2"></use></svg></label><input class="xr-var-data-in" id="data-4a800c6f-a931-433f-9a43-6c48ee9e22f1" type="checkbox"/><label for="data-4a800c6f-a931-433f-9a43-6c48ee9e22f1" title="Show/Hide data repr"><svg class="icon xr-icon-database"><use xlink:href="#icon-database"></use></svg></label><div class="xr-var-attrs"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>hours after the run starts</dd></dl></div><div class="xr-var-data"><pre>array([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
        18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
        36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
        54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71],
-      dtype=int32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-d4857a9f-a414-44d9-9eee-804bbb539f94" type="checkbox"/><label class="xr-section-summary" for="section-d4857a9f-a414-44d9-9eee-804bbb539f94" title="Expand/collapse section">Attributes: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>rain in the hour</dd><dt><span>units :</span></dt><dd>mm</dd></dl></div></li></ul></div></div>
+      dtype=int32)</pre></div></li></ul></div></li><li class="xr-section-item"><input checked="" class="xr-section-summary-in" id="section-b828eb88-c5e3-4257-8a37-92ed456c4a09" type="checkbox"/><label class="xr-section-summary" for="section-b828eb88-c5e3-4257-8a37-92ed456c4a09" title="Expand/collapse section">Attributes: <span>(2)</span></label><div class="xr-section-inline-details"></div><div class="xr-section-details"><dl class="xr-attrs"><dt><span>long_name :</span></dt><dd>rain in the hour</dd><dt><span>units :</span></dt><dd>mm</dd></dl></div></li></ul></div></div>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=75baaf9a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ef92998a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12522,7 +12528,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=51db7e81">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4296da57">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12558,7 +12564,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9a1d6315">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=34556e45">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12571,7 +12577,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=19dc6aea">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c53cae80">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12605,7 +12611,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e711863c">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fa2527d5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12634,7 +12640,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=82fad8cd">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7602c02d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12663,7 +12669,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=05f1e6d3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7fd5c08a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12675,7 +12681,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2045880b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e34f6be7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12777,7 +12783,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=29976756">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8aa66ef3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12787,7 +12793,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=2db97588">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5905936e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12802,7 +12808,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af0274a9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b6036ace">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12812,7 +12818,7 @@ Attributes:
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dc1503c8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=433a5355">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12840,7 +12846,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1369307d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d188dc7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -12855,7 +12861,7 @@ Attributes:
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ba93cb8c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=952e7322">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

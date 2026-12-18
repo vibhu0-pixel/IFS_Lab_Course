@@ -1,17 +1,19 @@
 """
 hms_run.py: run the Chukha model (HEC-HMS) from Python.
 
-The same way as the live system:
-    database (forecast_input)  ->  Forecast.dss  ->  HEC-HMS runs "Run 1"  ->  Run_1.dss  ->  flows  ->  database (forecast_output)
+    model/ (with its input Forecast.dss, ready)  ->  HEC-HMS runs "Run 1"  ->  the peaks  ->  database (forecast_output)
 
-HEC-HMS has its own Python inside (Jython). We write a small script for it, and HEC-HMS runs it.
-All times here are UTC.
+- The input is ready: model/Forecast.dss holds the rain and temperature of the forecast of 28 Oct 2026, 06 UTC
+  (+ the 20 days before). The live system writes this file itself before every run.
+- HEC-HMS has its own Python inside (Jython). We write a 4-line script for it, and HEC-HMS runs it.
+- All times here are UTC.
 """
 import os
 import pathlib
 import shutil
 import sqlite3
 import subprocess
+import xml.etree.ElementTree as ET
 
 import pandas as pd
 
@@ -39,21 +41,12 @@ def find_hms(path=r"C:\Program Files\HEC\HEC-HMS\4.13\HEC-HMS.cmd"):
     return path
 
 
-def run_in_hms(hms, script, folder, name):
-    """Save a small script in the folder and let HEC-HMS run it. Returns what HEC-HMS printed."""
-    file = pathlib.Path(folder) / name
-    file.write_text(script)
-    result = subprocess.run([hms, "-s", str(file)], cwd=os.path.dirname(hms),
-                            capture_output=True, text=True)
-    return result.stdout + result.stderr
-
-
 def slash(path):
     return str(path).replace("\\", "/")      # HEC-HMS's Python likes / in paths
 
 
 # ---------------------------------------------------------------------------------------------
-# 1. The input
+# 1. The input (to look at it: the same numbers are already inside model/Forecast.dss)
 # ---------------------------------------------------------------------------------------------
 def open_db():
     """The labs' database. Lab 02 must have saved the forecast into it."""
@@ -77,60 +70,14 @@ def read_inputs(db, warmup=True):
 
 
 # ---------------------------------------------------------------------------------------------
-# 2. Put the input into a copy of the model
+# 2. A copy of the model
 # ---------------------------------------------------------------------------------------------
-def prepare_model(hms, folder, inputs):
-    """Copy the model, then write the run window (control file) and the input (Forecast.dss)."""
-    folder = pathlib.Path(folder)
+def copy_model(name):
+    """Copy model/ to runs/<name>/. The run works on the copy; model/ stays as it is."""
+    folder = RUNS / name
     if folder.exists():
         shutil.rmtree(folder)
     shutil.copytree(MODEL, folder)
-
-    # HEC-HMS names each hour by its END: the hour 06:00-07:00 is "07:00"
-    first = inputs["time"].min() + pd.Timedelta(hours=1)
-    last = inputs["time"].max() + pd.Timedelta(hours=1)
-
-    # the run window
-    control = (
-        "Control: Forecast\n"
-        "     Time Zone ID: Asia/Calcutta\n"
-        "     Time Zone GMT Offset: 19800000\n"
-        f"     Start Date: {first.day} {first:%B %Y}\n"
-        f"     Start Time: {first:%H:%M}\n"
-        f"     End Date: {last.day} {last:%B %Y}\n"
-        f"     End Time: {last:%H:%M}\n"
-        "     Time Interval: 15\n"
-        "End:\n"
-    )
-    (folder / "Control_1.control").write_text(control)
-
-    # the input: one rain and one temperature series per sub-basin
-    script = [
-        "from hec.heclib.dss import HecDss",
-        "from hec.io import TimeSeriesContainer",
-        "from hec.heclib.util import HecTime",
-        f'dss = HecDss.open("{slash(folder / "Forecast.dss")}")',
-        "def put(name, values, units, kind):",
-        "    ts = TimeSeriesContainer()",
-        "    ts.fullName = name",
-        "    ts.interval = 60",
-        "    ts.values = values",
-        "    ts.numberValues = len(values)",
-        "    ts.units = units",
-        "    ts.type = kind",
-        "    start = HecTime()",
-        f'    start.set("{first:%d%b%Y}", "{first:%H:%M}")',
-        "    ts.startTime = start.value()",
-        "    dss.put(ts)",
-    ]
-    for sb, part in inputs.groupby("subbasin"):
-        script.append(f'put("//PPT SB-{sb}/PRECIP-INC//1HOUR/GAGE/", {part["rain_mm"].round(4).tolist()}, "MM", "PER-CUM")')
-        script.append(f'put("//Temp SB-{sb}/TEMPERATURE//1HOUR/GAGE/", {part["temp_C"].round(2).tolist()}, "DEG C", "INST-VAL")')
-    script += ["dss.done()", 'print("Input written.")']
-
-    out = run_in_hms(hms, "\n".join(script), folder, "_write_input.py")
-    if "Input written" not in out:
-        raise RuntimeError("Writing Forecast.dss failed:\n" + out[-1500:])
     return folder
 
 
@@ -143,13 +90,14 @@ def compute(hms, folder):
     for old in ["Run_1.dss", "Run_1.log"]:
         if (folder / old).exists():
             (folder / old).unlink()
-    script = (
+    script = folder / "_run.py"
+    script.write_text(
         "from hms.model import Project\n"
         f'project = Project.open("{slash(folder / "Chukka.hms")}")\n'
         'project.computeRun("Run 1")\n'
         "project.close()\n"
     )
-    run_in_hms(hms, script, folder, "_run.py")
+    subprocess.run([hms, "-s", str(script)], cwd=os.path.dirname(hms), capture_output=True, text=True)
     log = (folder / "Run_1.log").read_text(errors="replace") if (folder / "Run_1.log").exists() else ""
     if "Finished computing" not in log or "\nERROR" in log:
         raise RuntimeError("The run failed. See " + str(folder / "Run_1.log"))
@@ -157,43 +105,44 @@ def compute(hms, folder):
 
 
 # ---------------------------------------------------------------------------------------------
-# 4. The output
+# 4. The result: HEC-HMS's own summary (results/RUN_Run_1.results, an XML text file)
 # ---------------------------------------------------------------------------------------------
-def read_flows(hms, folder):
-    """Flow every 15 minutes at the five places, from Run_1.dss."""
-    folder = pathlib.Path(folder)
-    script = (
-        "from hec.heclib.dss import HecDss\n"
-        f'dss = HecDss.open("{slash(folder / "Run_1.dss")}")\n'
-        f'out = open("{slash(folder / "flows.csv")}", "w")\n'
-        'out.write("element,minutes,flow_m3s\\n")\n'
-        f"for e in {list(PLACES)}:\n"
-        '    ts = dss.get("//" + e + "/FLOW//15MIN/RUN:Run 1/")\n'
-        "    for i in range(ts.numberValues):\n"
-        '        out.write("%s,%d,%.4f\\n" % (e, ts.times[i], ts.values[i]))\n'
-        "out.close()\n"
-        "dss.done()\n"
-        'print("Flows read.")\n'
-    )
-    out = run_in_hms(hms, script, folder, "_read_flows.py")
-    if "Flows read" not in out:
-        raise RuntimeError("Reading Run_1.dss failed:\n" + out[-1500:])
-    flows = pd.read_csv(folder / "flows.csv")
-    flows["time"] = pd.Timestamp("1899-12-31") + pd.to_timedelta(flows["minutes"], unit="min")   # HEC-HMS counts minutes from 31 Dec 1899
-    flows["place"] = flows["element"].map(PLACES)
+def hms_time(text):
+    """HEC-HMS writes times like '31Oct2026, 04:15' (and midnight as '24:00' of the day before)."""
+    day, clock = [x.strip() for x in text.split(",")]
+    extra = pd.Timedelta(0)
+    if clock == "24:00":
+        clock, extra = "00:00", pd.Timedelta(days=1)
+    return pd.to_datetime(day + " " + clock, format="%d%b%Y %H:%M") + extra
+
+
+def read_peaks(folder, elements=PLACES):
+    """The highest flow of each element and when (UTC), from the run's summary file."""
+    root = ET.parse(pathlib.Path(folder) / "results" / "RUN_Run_1.results").getroot()
+    rows = []
+    for element in root.iter("BasinElement"):
+        name = element.get("name")
+        if name not in elements:
+            continue
+        stats = {m.get("type"): m.get("value") for m in element.iter("StatisticMeasure")}
+        rows.append({
+            "element": name,
+            "place": PLACES.get(name, name),
+            "peak_m3s": round(float(stats["Outflow Maximum"]), 1),
+            "peak_time": hms_time(stats["Outflow Maximum Time"]),
+        })
+    return pd.DataFrame(rows)
+
+
+# ---------------------------------------------------------------------------------------------
+# 5. The flow lines and the database
+# ---------------------------------------------------------------------------------------------
+def read_flows():
+    """The live system's flow every 15 minutes at the five places, for the same forecast (28 Oct 2026, 06 UTC)."""
+    flows = pd.read_csv(DATA / "live" / "live_output_28_Oct_2026_06UTC.csv", parse_dates=["time"])
     return flows[["place", "time", "flow_m3s"]]
 
 
-def run_model(hms, name, inputs):
-    """All in one: copy, input, run, output."""
-    folder = prepare_model(hms, RUNS / name, inputs)
-    compute(hms, folder)
-    return read_flows(hms, folder)
-
-
-# ---------------------------------------------------------------------------------------------
-# 5. Into the database
-# ---------------------------------------------------------------------------------------------
 def save_flows(db, flows):
     """The 72 forecast hours into forecast_output. Delete this cycle first, then add: like the live system."""
     out = flows[flows["time"] >= pd.Timestamp(CYCLE)].copy()     # only the forecast, not the warm-up
