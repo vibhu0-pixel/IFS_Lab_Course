@@ -21,7 +21,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 DATA = HERE / "data"
 MODEL = HERE / "model"        # the model files: never changed, every run uses a copy
 RUNS = HERE / "runs"          # the copies
-DB = HERE.parent / "hydro_lab.db"      # the labs' database (Labs 01 and 02 fill it)
+DB = HERE.parent / "hydro_lab.db"      # the labs' database (Lab 02 fills it; else the saved copy in data/database/)
 CYCLE = "2026-10-28 06:00"                      # the forecast run we use: 06 UTC of 28 Oct 2026
 
 # name in the model -> place
@@ -49,10 +49,15 @@ def slash(path):
 # 1. The input (to look at it: the same numbers are already inside model/Forecast.dss)
 # ---------------------------------------------------------------------------------------------
 def open_db():
-    """The labs' database. Lab 02 must have saved the forecast into it."""
-    if not DB.exists():
-        raise FileNotFoundError("No database at " + str(DB) + ". Run Labs 01 and 02 first (in the folder above).")
-    return sqlite3.connect(DB)
+    """The labs' database. No forecast in it (Lab 02 not run on this PC)? It is filled from the saved copy, as in Labs 04 and 05."""
+    db = sqlite3.connect(DB)
+    tables = pd.read_sql("SELECT name FROM sqlite_master", db)["name"].tolist()
+    if "forecast_input" in tables:
+        print("forecast_input : in the database")
+    else:
+        pd.read_csv(HERE.parent / "data" / "database" / "forecast_input.csv").to_sql("forecast_input", db, index=False)
+        print("forecast_input : filled from data/database/")
+    return db
 
 
 def read_inputs(db, warmup=True):

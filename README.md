@@ -18,7 +18,7 @@ Hands-on Python labs with data from the Wang Chhu basin above the Chukha dam in 
 | `06_Dashboard/` | Run a small web dashboard (map, river flow, rain) on that API. PC only |
 
 - Labs 01 and 02 write a small database, `hydro_lab.db`, in this folder. Labs 04 and 05 read it.
-- Did not run 01 or 02 (or a fresh Colab)? Labs 04 and 05 fill the database from `data/database/` by themselves.
+- Did not run 01 or 02 on this PC (ran them on Colab, or skipped them)? The HEC-HMS demo, Labs 04, 05 and 06 fill the database from `data/database/` by themselves.
 
 There are two ways to run the labs. **Way 1, Google Colab, is the easiest.**
 
